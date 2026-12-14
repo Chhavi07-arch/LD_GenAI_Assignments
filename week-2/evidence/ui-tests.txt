@@ -1,0 +1,12 @@
+
+ RUN  v5.1.2 /Users/chhaviahlawat/LD_GenAI_Assignments
+
+ ✓ week-2/tests/ui.test.jsx > planner UI: preview does not confirm; edited draft saved only by explicit click 463ms
+ ✓ week-2/tests/ui.test.jsx > planner UI: switching goals removes stale preview 98ms
+ ✓ week-2/tests/ui.test.jsx > interview UI: generated questions display; failed evaluation has error and no fake review 232ms
+ ✓ week-2/tests/ui.test.jsx > reviewer UI: draft never auto-approves; edit and explicit approval preserve draft 179ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  15:25:13
+   Duration  3.14s (environment 46%, tests 37%, setup 7%, transform 7%, import 3%)

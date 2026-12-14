@@ -7,7 +7,7 @@ Assignment source: [Mrinal Bhattacharya's course repository](https://github.com/
 | Week | Work | Status |
 | --- | --- | --- |
 | [Week 1](week-1/README.md) | Six Express applications: native Gemini, LangChain, Tavily and custom tools | Implemented; automated checks recorded; live AI checks pending keys |
-| Week 2 | Study planner, interview workspace, project review dashboard | In progress |
+| [Week 2](week-2/README.md) | Study planner, interview workspace, project review dashboard | Implemented; MongoDB/API/UI checks recorded; live AI checks pending keys |
 | Week 3 | Stateless/Map tutor, multiple chats, persistent memory | In progress |
 
 ## Setup
