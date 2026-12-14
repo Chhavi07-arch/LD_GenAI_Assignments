@@ -8,11 +8,11 @@ Assignment source: [Mrinal Bhattacharya's course repository](https://github.com/
 | --- | --- | --- |
 | [Week 1](week-1/README.md) | Six Express applications: native Gemini, LangChain, Tavily and custom tools | Implemented; automated checks recorded; live AI checks pending keys |
 | [Week 2](week-2/README.md) | Study planner, interview workspace, project review dashboard | Implemented; MongoDB/API/UI checks recorded; live AI checks pending keys |
-| Week 3 | Stateless/Map tutor, multiple chats, persistent memory | In progress |
+| [Week 3](week-3/README.md) | Stateless/Map tutor, multiple chats, persistent memory | Implemented; isolation, UI and process-restart checks recorded; live AI checks pending keys |
 
 ## Setup
 
-Use Node.js 22 or newer. Run commands from this repository's root:
+Use Node.js 22.12+ LTS or 24 LTS. Run commands from this repository's root:
 
 ```sh
 npm ci
@@ -30,3 +30,5 @@ npm test
 ```
 
 See each week's README for endpoints, evidence and limitations. Automated tests do not establish the semantic accuracy of live model responses. Pending live checks and screenshots are listed explicitly rather than reported as completed.
+
+All 12 currently listed assignments have implementations. See [TESTING.md](TESTING.md) for the 103 passing automated checks, build results, sanitized evidence and pending live-model/screenshots checklist. Use `.nvmrc` (`nvm install`, then `nvm use`) for Node 24.

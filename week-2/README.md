@@ -59,7 +59,7 @@ npm run build:week2
 
 The API suite runs against a real ephemeral MongoDB replica set with **explicit scripted AI services**. Each assignment has at least six tested scenarios, including malformed inputs, missing records and failures. The React interaction tests exercise preview/confirmation, stale-preview clearing, provider-error display and explicit instructor approval using a mocked HTTP layer.
 
-Recorded evidence: [API/database tests](evidence/automated-tests.tap), [React interaction tests](evidence/ui-tests.txt). These are automated test results, not live Gemini responses or browser screenshots. Live semantic checks, model-invocation evidence and screenshots remain pending working API credentials. In particular, verify plan time allocations, interview difficulty and criterion-specific grounding with real model output before submission.
+Recorded evidence: [API/database tests](evidence/automated-tests.tap), [actual HTTP test exchanges](evidence/http-responses.json), [React interaction tests](evidence/ui-tests.txt). These are automated test results, not live Gemini responses or browser screenshots. Live semantic checks, model-invocation evidence and screenshots remain pending working API credentials. In particular, verify plan time allocations, interview difficulty and criterion-specific grounding with real model output before submission.
 
 ## Limits and sources
 

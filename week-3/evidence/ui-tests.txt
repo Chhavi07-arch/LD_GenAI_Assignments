@@ -1,0 +1,16 @@
+
+ RUN  v5.1.2 /Users/chhaviahlawat/LD_GenAI_Assignments
+
+ ✓ week-3/tests/ui.test.jsx > chat UI: consecutive messages keep one stable UUID 229ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: new chat has new ID and empty transcript; switching restores A 239ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: loading blocks sending, switching and new chat until origin receives reply 76ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: 502 error retains input without a fabricated assistant reply 61ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: whitespace cannot be sent and refresh discards Map UI state 145ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: clear calls selected ID and leaves another local transcript intact 137ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: Mongo mode restores saved list and messages after remount 21ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: response for another ID is rejected 48ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  15:31:58
+   Duration  1.85s (tests 56%, environment 30%, setup 7%, transform 4%, import 3%)

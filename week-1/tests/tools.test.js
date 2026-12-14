@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { lookup, makeTools as universityTools } from '../04-university-helpdesk/index.js';
 import { total, breakdown, categoryTotal, budgetStatus, makeTools as expenseTools } from '../05-expense-assistant/index.js';
 import { findProducts, filterProducts, bundlePrice, makeInternalTools } from '../06-shopping-advisor/index.js';
-import { finalAgentText, messageText } from '../../shared/ai.js';
+import { finalAgentText, messageText, assertSearchEvidence } from '../../shared/ai.js';
 import { AIMessage, ToolMessage } from '@langchain/core/messages';
 
 test('university: normalize aliases and preserve scholarship qualification', () => {
@@ -65,4 +65,17 @@ test('only final assistant text is returned; tool and reasoning blocks excluded'
   assert.equal(finalAgentText({ messages: [new AIMessage('Final answer')] }), 'Final answer');
   assert.throws(() => finalAgentText({ messages: [new ToolMessage({ content: 'Raw data', tool_call_id: '1' })] }));
   assert.throws(() => finalAgentText({ messages: [new AIMessage({ content: '', tool_calls: [{ id: '1', name: 'lookup', args: {} }] })] }));
+});
+test('search evidence: provider error objects and empty results cannot count as evidence', () => {
+  for (const data of [{ error: 'Search unavailable' }, { results: [] }]) {
+    const message = new ToolMessage({ name: 'tavily_search', content: JSON.stringify(data), tool_call_id: 'search' });
+    assert.throws(() => assertSearchEvidence([message], 'Unsupported answer'));
+  }
+});
+test('search evidence: final source links must have been retrieved', () => {
+  const message = new ToolMessage({ name: 'tavily_search', content: JSON.stringify({ results: [{ url: 'https://example.com/jobs' }] }), tool_call_id: 'search' });
+  assert.doesNotThrow(() => assertSearchEvidence([message], 'Sources: [Posting](https://example.com/jobs)'));
+  assert.throws(() => assertSearchEvidence([message], 'Sources: https://invented.example/jobs'));
+  assert.throws(() => assertSearchEvidence([message], 'No sources supplied'));
+  assert.doesNotThrow(() => assertSearchEvidence([], 'Direct educational answer'));
 });

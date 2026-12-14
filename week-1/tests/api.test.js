@@ -1,6 +1,7 @@
-import { test } from 'node:test';
+import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
-import request from 'supertest';
+import { createHttpRecorder } from '../../test-support/http-evidence.js';
+const { request, save } = createHttpRecorder();
 import { createApp } from '../app.js';
 
 const cases = [
@@ -41,3 +42,5 @@ for (const [path, valid, invalid] of cases) {
     assert.equal((await request(createApp()).post(path).send({ ...valid, [field]: 'a'.repeat(10001) })).status, 400);
   });
 }
+
+after(() => save(new URL('../evidence/http-responses.json', import.meta.url)));

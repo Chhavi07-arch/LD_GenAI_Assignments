@@ -30,6 +30,23 @@ export function finalAgentText(result) {
   if (!text) throw new Error('Empty assistant message');
   return text;
 }
+export function assertSearchEvidence(toolMessages, answer) {
+  const searchMessages = toolMessages.filter(message => message.name === 'tavily_search');
+  if (!searchMessages.length) return;
+  const urls = new Set();
+  const normalizeUrl = value => new URL(value.replace(/[),.;]+$/g, '')).href;
+  for (const message of searchMessages) {
+    let data;
+    try { data = JSON.parse(messageText(message)); } catch { throw new Error('Unreadable search evidence'); }
+    // Tavily can return an error object with a successful tool-message status.
+    if (data.error || !Array.isArray(data.results) || !data.results.length) throw new Error('Search failed or found no evidence');
+    for (const result of data.results) {
+      if (typeof result.url === 'string' && /^https?:\/\//.test(result.url)) urls.add(normalizeUrl(result.url));
+    }
+  }
+  const citations = answer.match(/https?:\/\/[^\s<>"\]]+/g) || [];
+  if (!citations.length || citations.some(url => !urls.has(normalizeUrl(url)))) throw new Error('Search answer contains missing or unretrieved source links');
+}
 export const nativeGenerate = (system, data) => upstream(async () => {
   const { apiKey, model } = settings();
   nativeClient ??= new GoogleGenAI({ apiKey });
@@ -57,6 +74,8 @@ export function agentService({ system, makeTools, requireTool = false, getModel 
     const toolMessages = result.messages.filter(m => (m.getType?.() || m._getType?.()) === 'tool');
     if (requireTool && !toolMessages.length) throw new Error('Required research/lookup did not run');
     if (toolMessages.some(m => m.status === 'error')) throw new Error('Required tool failed');
-    return finalAgentText(result);
+    const answer = finalAgentText(result);
+    assertSearchEvidence(toolMessages, answer);
+    return answer;
   });
 }

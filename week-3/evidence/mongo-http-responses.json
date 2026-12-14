@@ -1,0 +1,221 @@
+{
+  "mode": "Actual local HTTP exchanges; synthetic data; scripted AI provider, NOT live Gemini",
+  "exchanges": [
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "chat-a",
+        "prompt": "I prefer JavaScript."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "chat-a",
+        "response": "Scripted example answer"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "chat-a",
+        "prompt": "Simplify the previous example."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "chat-a",
+        "response": "Scripted example answer"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "a",
+        "prompt": "My language is JavaScript"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "a",
+        "response": "Answer"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "b",
+        "prompt": "My language is Python"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "b",
+        "response": "Answer"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "b",
+        "prompt": "Which language?"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "b",
+        "response": "Answer"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "id": "newer",
+          "title": "New title",
+          "updatedAt": "2026-01-02T00:00:00.000Z"
+        },
+        {
+          "id": "older",
+          "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "updatedAt": "2026-01-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations/newer/messages",
+      "request": null,
+      "status": 200,
+      "response": {
+        "conversationId": "newer",
+        "messages": [
+          {
+            "role": "user",
+            "content": "New title"
+          },
+          {
+            "role": "assistant",
+            "content": "Answer"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations/missing/messages",
+      "request": null,
+      "status": 404,
+      "response": {
+        "error": "Conversation not found"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations/bad.id/messages",
+      "request": null,
+      "status": 400,
+      "response": {
+        "error": "request: Use 1–100 letters, digits, underscores or hyphens"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "fresh",
+        "prompt": "Hello"
+      },
+      "status": 502,
+      "response": {
+        "error": "AI provider or required tool unavailable; please retry"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "existing",
+        "prompt": "Follow-up"
+      },
+      "status": 502,
+      "response": {
+        "error": "AI provider or required tool unavailable; please retry"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "fresh",
+        "prompt": "Hi"
+      },
+      "status": 502,
+      "response": {
+        "error": "AI provider or required tool unavailable; please retry"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "a",
+        "prompt": "Hi"
+      },
+      "status": 500,
+      "response": {
+        "error": "Database or application operation failed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "a",
+        "prompt": "Hi"
+      },
+      "status": 500,
+      "response": {
+        "error": "Database or application operation failed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "bad.id",
+        "prompt": "Hello"
+      },
+      "status": 400,
+      "response": {
+        "error": "conversationId: Use 1–100 letters, digits, underscores or hyphens"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "valid",
+        "prompt": " "
+      },
+      "status": 400,
+      "response": {
+        "error": "prompt: Too small: expected string to have >=1 characters"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prompt": "Hello"
+      },
+      "status": 400,
+      "response": {
+        "error": "conversationId: Use 1–100 letters, digits, underscores or hyphens"
+      }
+    }
+  ]
+}

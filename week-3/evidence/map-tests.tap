@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: stateless and single-array stages expose their different model inputs
+ok 1 - stateless and single-array stages expose their different model inputs
+  ---
+  duration_ms: 1.442
+  type: 'test'
+  ...
+# Subtest: Map: A and B histories isolate preferences and include previous assistant
+ok 2 - Map: A and B histories isolate preferences and include previous assistant
+  ---
+  duration_ms: 81.241125
+  type: 'test'
+  ...
+# Subtest: Map: clearing A removes only A; reuse has empty context
+ok 3 - Map: clearing A removes only A; reuse has empty context
+  ---
+  duration_ms: 9.611375
+  type: 'test'
+  ...
+# Subtest: Map: new server store starts empty; callers cannot mutate stored arrays
+ok 4 - Map: new server store starts empty; callers cannot mutate stored arrays
+  ---
+  duration_ms: 0.439625
+  type: 'test'
+  ...
+# Subtest: Map: invalid IDs, blank prompts and oversized prompts never invoke model
+ok 5 - Map: invalid IDs, blank prompts and oversized prompts never invoke model
+  ---
+  duration_ms: 21.107834
+  type: 'test'
+  ...
+# Subtest: Map: provider failure and empty response leave successful history unchanged
+ok 6 - Map: provider failure and empty response leave successful history unchanged
+  ---
+  duration_ms: 6.251625
+  type: 'test'
+  ...
+# Subtest: Map: simultaneous same-ID turns serialize and second sees first reply
+ok 7 - Map: simultaneous same-ID turns serialize and second sees first reply
+  ---
+  duration_ms: 5.271208
+  type: 'test'
+  ...
+# Subtest: Map: failed turn releases the queue and next valid turn succeeds
+ok 8 - Map: failed turn releases the queue and next valid turn succeeds
+  ---
+  duration_ms: 6.503291
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1782.9485

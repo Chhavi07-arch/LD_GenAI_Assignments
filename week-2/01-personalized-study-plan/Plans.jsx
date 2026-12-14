@@ -23,6 +23,15 @@ export default function Plans() {
     [draft, setDraft] = useState(""),
     [saved, setSaved] = useState(false);
   const { busy, error, run, setError } = useTask();
+  const savedGoal = goals.find((goal) => goal._id === selected);
+  const unsavedChanges =
+    savedGoal &&
+    (form.subject.trim() !== savedGoal.subject ||
+      JSON.stringify(splitTopics(form.topics)) !==
+        JSON.stringify(savedGoal.topics) ||
+      form.deadline !== savedGoal.deadline.slice(0, 10) ||
+      Number(form.hoursPerDay) !== savedGoal.hoursPerDay ||
+      form.proficiency !== savedGoal.proficiency);
   useEffect(() => {
     let current = true;
     Promise.all([api("/api/goals"), api("/api/plans")])
@@ -173,7 +182,12 @@ export default function Plans() {
                 </button>
               )}
             </div>
-            <button disabled={!selected} onClick={generate}>
+            {unsavedChanges && (
+              <p className="muted">
+                Update the selected goal before generating a new preview.
+              </p>
+            )}
+            <button disabled={!selected || unsavedChanges} onClick={generate}>
               {busy
                 ? "Working…"
                 : preview

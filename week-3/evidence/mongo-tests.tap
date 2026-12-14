@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: Mongo: first turn creates metadata + pair, second preserves title and passes four messages
+ok 1 - Mongo: first turn creates metadata + pair, second preserves title and passes four messages
+  ---
+  duration_ms: 1867.936959
+  type: 'test'
+  ...
+# Subtest: Mongo: different ID receives no other conversation history
+ok 2 - Mongo: different ID receives no other conversation history
+  ---
+  duration_ms: 42.228417
+  type: 'test'
+  ...
+# Subtest: Mongo: list and retrieval use no model; title truncated and activity sorted
+ok 3 - Mongo: list and retrieval use no model; title truncated and activity sorted
+  ---
+  duration_ms: 48.536958
+  type: 'test'
+  ...
+# Subtest: Mongo: equal timestamps use ObjectId as deterministic chronological tie-breaker
+ok 4 - Mongo: equal timestamps use ObjectId as deterministic chronological tie-breaker
+  ---
+  duration_ms: 21.6095
+  type: 'test'
+  ...
+# Subtest: Mongo: provider failure creates no fresh conversation and does not change existing history
+ok 5 - Mongo: provider failure creates no fresh conversation and does not change existing history
+  ---
+  duration_ms: 23.798
+  type: 'test'
+  ...
+# Subtest: Mongo: failed pair validation rolls back metadata and both messages
+ok 6 - Mongo: failed pair validation rolls back metadata and both messages
+  ---
+  duration_ms: 12.742291
+  type: 'test'
+  ...
+# Subtest: Mongo: database read/write failures produce 500 rather than false success
+ok 7 - Mongo: database read/write failures produce 500 rather than false success
+  ---
+  duration_ms: 12.464584
+  type: 'test'
+  ...
+# Subtest: Mongo: invalid input rejected before provider/database writes
+ok 8 - Mongo: invalid input rejected before provider/database writes
+  ---
+  duration_ms: 4.425417
+  type: 'test'
+  ...
+# Subtest: Mongo: actual server process restart reopens the same persisted history
+ok 9 - Mongo: actual server process restart reopens the same persisted history
+  ---
+  duration_ms: 1557.458042
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5865.591875

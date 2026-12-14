@@ -1,0 +1,20 @@
+
+ RUN  v5.1.2 /Users/chhaviahlawat/LD_GenAI_Assignments
+
+ ✓ week-3/tests/ui.test.jsx > chat UI: consecutive messages keep one stable UUID 351ms
+ ✓ week-2/tests/ui.test.jsx > planner UI: preview does not confirm; edited draft saved only by explicit click 410ms
+ ✓ week-2/tests/ui.test.jsx > planner UI: switching goals removes stale preview 107ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: new chat has new ID and empty transcript; switching restores A 336ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: loading blocks sending, switching and new chat until origin receives reply 138ms
+ ✓ week-2/tests/ui.test.jsx > interview UI: generated questions display; failed evaluation has error and no fake review 284ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: 502 error retains input without a fabricated assistant reply 98ms
+ ✓ week-2/tests/ui.test.jsx > reviewer UI: draft never auto-approves; edit and explicit approval preserve draft 244ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: whitespace cannot be sent and refresh discards Map UI state 224ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: clear calls selected ID and leaves another local transcript intact 179ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: Mongo mode restores saved list and messages after remount 25ms
+ ✓ week-3/tests/ui.test.jsx > chat UI: response for another ID is rejected 61ms
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  15:36:43
+   Duration  3.04s (tests 49%, environment 35%, setup 7%, transform 6%, import 4%)

@@ -43,7 +43,7 @@ Support tones: professional/friendly/apologetic. Career accepts an empty `curren
 
 Additional tests execute the actual Zod tools, verify reference totals (13,500 spent / 6,500 remaining), inclusive prices, RAM filtering, zero stock, duplicate bundle items and final-message extraction. Agent integration tests execute the real `createAgent` loop and actual tools using a scripted model. Their terminal records demonstrate tool execution, not live model selection quality.
 
-Recorded output: [evidence/automated-tests.tap](evidence/automated-tests.tap).
+Recorded output: [evidence/automated-tests.tap](evidence/automated-tests.tap) and [actual HTTP test exchanges](evidence/http-responses.json), explicitly labeled scripted provider responses. Search errors returned as successful tool-message objects are rejected; final search citations are checked against retrieved URL fields. This validates URL provenance, not whether a source supports every claim.
 
 After adding working keys, run `node week-1/run-live.js` to execute the synthetic acceptance requests in `requests.json`. It records actual HTTP responses and tool logs under `week-1/evidence/`. Inspect the responses against each `expectedBehavior`, verify retrieved links, and capture screenshots of actual responses. **Live Gemini/Tavily results and screenshots have not yet been collected.** Never label test doubles as live AI evidence.
 

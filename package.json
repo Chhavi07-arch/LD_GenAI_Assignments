@@ -5,19 +5,25 @@
   "type": "module",
   "author": "Chhavi07-arch",
   "engines": {
-    "node": ">=22"
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
   },
   "scripts": {
     "week1": "node week-1/server.js",
     "test:week1": "node --test week-1/tests/*.test.js",
-    "test": "npm run test:week1 && npm run test:week2",
+    "test": "npm run test:week1 && npm run test:week2 && npm run test:week3 && npm run test:ui",
     "week2": "node week-2/server.js",
     "ui:week2": "vite --config week-2/client/vite.config.js",
     "build:week2": "vite build --config week-2/client/vite.config.js",
     "test:week2": "node --test week-2/tests/*.test.js",
     "db": "node scripts/local-db.js",
     "seed:week2": "node week-2/seed.js",
-    "test:ui": "vitest run"
+    "test:ui": "vitest run",
+    "week3:map": "node week-3/server.js --store=map",
+    "week3:mongo": "node week-3/server.js --store=mongo",
+    "ui:week3": "vite --config week-3/02-multi-chat-frontend/vite.config.js",
+    "build:week3": "vite build --config week-3/02-multi-chat-frontend/vite.config.js",
+    "demo:memory": "node week-3/01-memory-enabled-tutor/demo.js",
+    "test:week3": "node --test week-3/tests/*.test.js"
   },
   "dependencies": {
     "@google/genai": "3.9.0",
