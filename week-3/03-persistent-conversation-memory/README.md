@@ -10,4 +10,12 @@ The list endpoint sorts by latest activity. Message retrieval returns 404 for un
 
 Nine tests cover first/second-turn counts, isolation, title retention/truncation, activity order, timestamp ties and index creation, provider failure, rollback, database unavailability, invalid input and a real backend-process restart. The [restart trace](../evidence/restart-trace.json) is captured from two real server processes using a scripted provider and the same MongoDB; [database snapshot](../evidence/database-snapshot.json) contains only synthetic records.
 
-The app has no authentication, pagination, context trimming or distributed turn lock. The MongoDB reference is not an automatic foreign-key constraint. See the week README for these limitations and pending live Gemini checks.
+The app has no authentication, pagination, context trimming or distributed turn lock. The MongoDB reference is not an automatic foreign-key constraint. See the week README for these limitations and live Gemini evidence.
+
+## Browser evidence
+
+Actual responses from the configured providers and real local applications. [Full weekly gallery](../SCREENSHOTS.md) · [Live verification review](../evidence/LIVE-REVIEW.md).
+
+Actual MongoDB history is reloaded through the history API.
+
+![Persisted conversation reopened after refresh](../evidence/screenshots/05-persistent-chat-reopened.png)

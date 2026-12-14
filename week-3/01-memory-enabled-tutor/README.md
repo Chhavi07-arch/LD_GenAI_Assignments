@@ -7,3 +7,11 @@ From the repository root: `npm run demo:memory` demonstrates the three stages wi
 `POST /api/tutor/chat` accepts `{conversationId, prompt}`. `DELETE /api/tutor/conversations/:id` clears only that ID. Messages are appended only after successful generation. A per-ID queue prevents simultaneous turns or a clear from racing within one server process.
 
 Eight automated cases cover stage differences, A/B isolation, previous-assistant inclusion, current-prompt uniqueness, clear/reuse, fresh-store memory loss, input validation, provider failure and queue recovery/concurrency. [Run instructions and limitations](../README.md).
+
+## Browser evidence
+
+Actual responses from the configured providers and real local applications. [Full weekly gallery](../SCREENSHOTS.md) · [Live verification review](../evidence/LIVE-REVIEW.md).
+
+Actual follow-up uses the original conversation ID.
+
+![Returning to the original conversation](../evidence/screenshots/04-map-followup.png)

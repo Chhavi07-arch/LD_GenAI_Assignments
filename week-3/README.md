@@ -63,7 +63,9 @@ The tests use synthetic conversations and **explicit scripted providers**, not G
 - [Process restart trace](evidence/restart-trace.json): two actual Node server processes reuse the same database; the second receives the earlier successful turn.
 - [React interaction tests](evidence/ui-tests.txt): stable UUIDs, new chats, switching, loading locks, failures, refresh behavior, clearing and saved-history loading.
 
-Each assignment has at least five tested cases, including invalid input and failed responses. Live Gemini continuity checks and browser screenshots are still pending credentials/browser capture; the recorded responses above are accurately labeled test-provider responses.
+Each assignment has at least five automated cases, including invalid input and failed responses. Separately, [six real browser screenshots](SCREENSHOTS.md) and [live HTTP exchanges](evidence/live-browser-responses.json) show successful Gemini turns, separate chats, follow-up recall, selective clearing and persisted-history refresh.
+
+The [live process-restart trace](evidence/live-restart-trace.json) uses real Gemini with two actual backend processes and the same temporary MongoDB database. Both conversations retained their own preferences across restart; retrieval order, original titles and negative requests were checked. Run `npm run live:memory` to repeat it. [Live verification review](evidence/LIVE-REVIEW.md).
 
 ## Limits
 

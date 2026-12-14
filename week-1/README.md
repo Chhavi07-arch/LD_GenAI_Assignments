@@ -2,14 +2,14 @@
 
 Six separate assignment modules share an Express server and reusable provider clients.
 
-| Assignment | POST endpoint | Implementation |
-| --- | --- | --- |
-| [01 Customer support](01-customer-support) | `/support/reply` | Native `@google/genai`, authoritative policies and tone validation |
-| [02 Interview evaluator](02-interview-evaluator) | `/interview/evaluate` | `ChatGoogle.invoke`, rubric and optional reference answer |
-| [03 Career research](03-career-research) | `/career/analyze` | `createAgent` + Tavily, required actual tool execution |
-| [04 University helpdesk](04-university-helpdesk) | `/helpdesk/chat` | Custom university lookup, multiple policy topics |
-| [05 Expense assistant](05-expense-assistant) | `/expenses/chat` | Four tools, JavaScript calculations and proposed-purchase shortfall |
-| [06 Shopping advisor](06-shopping-advisor) | `/shopping/chat` | Three catalogue tools + Tavily + optional bundle calculator |
+| Assignment                                       | POST endpoint         | Implementation                                                      |
+| ------------------------------------------------ | --------------------- | ------------------------------------------------------------------- |
+| [01 Customer support](01-customer-support)       | `/support/reply`      | Native `@google/genai`, authoritative policies and tone validation  |
+| [02 Interview evaluator](02-interview-evaluator) | `/interview/evaluate` | `ChatGoogle.invoke`, rubric and optional reference answer           |
+| [03 Career research](03-career-research)         | `/career/analyze`     | `createAgent` + Tavily, required actual tool execution              |
+| [04 University helpdesk](04-university-helpdesk) | `/helpdesk/chat`      | Custom university lookup, multiple policy topics                    |
+| [05 Expense assistant](05-expense-assistant)     | `/expenses/chat`      | Four tools, JavaScript calculations and proposed-purchase shortfall |
+| [06 Shopping advisor](06-shopping-advisor)       | `/shopping/chat`      | Three catalogue tools + Tavily + optional bundle calculator         |
 
 ## Run
 
@@ -45,7 +45,9 @@ Additional tests execute the actual Zod tools, verify reference totals (13,500 s
 
 Recorded output: [evidence/automated-tests.tap](evidence/automated-tests.tap) and [actual HTTP test exchanges](evidence/http-responses.json), explicitly labeled scripted provider responses. Search errors returned as successful tool-message objects are rejected; final search citations are checked against retrieved URL fields. This validates URL provenance, not whether a source supports every claim.
 
-After adding working keys, run `node week-1/run-live.js` to execute the synthetic acceptance requests in `requests.json`. It records actual HTTP responses and tool logs under `week-1/evidence/`. Inspect the responses against each `expectedBehavior`, verify retrieved links, and capture screenshots of actual responses. **Live Gemini/Tavily results and screenshots have not yet been collected.** Never label test doubles as live AI evidence.
+All **38 live acceptance requests passed their expected HTTP statuses**, with real Gemini and Tavily. [Live responses](evidence/live-responses.json), [actual tool execution trace](evidence/live-tool-trace.txt), [review of sample behavior](evidence/LIVE-REVIEW.md), [source spot-check](evidence/SOURCE-REVIEW.md), and [45 screenshots](SCREENSHOTS.md).
+
+Run `npm run live:week1` to repeat the cases. The runner defaults to a 15-second pause between requests to reduce free-tier rate-limit failures. After a failed run, `npm run live:week1 -- --retry-failed` retries only mismatched statuses. `--path=/support/reply` reruns a selected endpoint while retaining other recorded results. `LIVE_DELAY_MS` adjusts pacing. Rate limits can still cause 502 responses; initial failures are retained separately from the final passing evidence. API success does not establish every generated claim's correctness.
 
 ## What JavaScript enforces versus what the model does
 

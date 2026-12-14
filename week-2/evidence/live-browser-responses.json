@@ -1,0 +1,269 @@
+{
+  "mode": "Actual HTTP exchanges from real browser actions; no mocked providers",
+  "results": [
+    {
+      "week": "week-2",
+      "method": "POST",
+      "route": "/api/goals",
+      "request": {
+        "subject": "React",
+        "topics": [
+          "Hooks",
+          "Routing",
+          "Redux"
+        ],
+        "deadline": "2026-12-18",
+        "hoursPerDay": 1.5,
+        "proficiency": "Beginner"
+      },
+      "status": 201,
+      "response": {
+        "subject": "React",
+        "topics": [
+          "Hooks",
+          "Routing",
+          "Redux"
+        ],
+        "deadline": "2026-12-18T00:00:00.000Z",
+        "hoursPerDay": 1.5,
+        "proficiency": "Beginner",
+        "status": "active",
+        "_id": "6b1fdab1da62d821e79f6719",
+        "createdAt": "2026-12-14T12:01:53.718Z",
+        "updatedAt": "2026-12-14T12:01:53.718Z",
+        "__v": 0
+      },
+      "checkedAt": "2026-12-14T12:01:53.739Z"
+    },
+    {
+      "week": "week-2",
+      "method": "POST",
+      "route": "/api/plans/preview",
+      "request": {
+        "goalId": "6b1fdab1da62d821e79f6719"
+      },
+      "status": 200,
+      "response": {
+        "goalId": "6b1fdab1da62d821e79f6719",
+        "days": 5,
+        "availableHours": 7.5,
+        "goalVersion": "2026-12-14T12:01:53.718Z",
+        "generatedPlan": "Day 1 (2026-12-14): Introduction to React Hooks\n- Available Hours: 1.5 hours\n- Daily Objective: Understand and apply core React Hooks (useState and useEffect) at a beginner level.\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Concepts of functional components, state management using `useState`, and side effects using `useEffect`.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Build a simple counter and a data-fetching component to practice hooks.\n  - 01:15 - 01:25 (10 mins): Revision - Review written code and document how dependency arrays work in `useEffect`.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Verify if state updates trigger re-renders correctly.\n\nDay 2 (2026-12-15): Advanced Hooks (useContext and useRef)\n- Available Hours: 1.5 hours\n- Daily Objective: Learn how to manage global component state with `useContext` and access DOM elements using `useRef`.\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Theory of context creation, provider wrapping, consuming context, and reference persistence.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Implement a basic theme switcher (Dark/Light mode) using `useContext` and a focus input using `useRef`.\n  - 01:15 - 01:25 (10 mins): Revision - Trace data flow through context providers and consumers.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Test if components re-render appropriately upon context value changes.\n\nDay 3 (2026-12-16): Client-Side Routing with React Router\n- Available Hours: 1.5 hours\n- Daily Objective: Master single-page application navigation using React Router (BrowserRouter, Routes, Route, Link, and useParams).\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Concepts of client-side routing, defining paths, and handling dynamic URL parameters.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Build a multi-page app with a Home, About, and a dynamic Profile page taking user IDs via route parameters.\n  - 01:15 - 01:25 (10 mins): Revision - Review navigation links and route matching behavior.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Confirm links change views seamlessly without full browser reloads.\n\nDay 4 (2026-12-17): Introduction to State Management with Redux (Redux Toolkit)\n- Available Hours: 1.5 hours\n- Daily Objective: Understand Redux fundamentals and set up Redux Toolkit (configureStore, createSlice, useDispatch, useSelector).\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Redux architecture, single source of truth, actions, reducers, and store setup using Redux Toolkit.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Create a Redux slice for a shopping cart and connect components using selectors and dispatch hooks.\n  - 01:15 - 01:25 (10 mins): Revision - Review the cycle of dispatching actions and updating state in the store.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Verify state changes reflect accurately inside the UI components.\n\nDay 5 (2026-12-18): Comprehensive Integration and Final Revision\n- Available Hours: 1.5 hours\n- Daily Objective: Combine Hooks, Routing, and Redux into a cohesive miniature project and perform final self-assessment.\n- Schedule:\n  - 00:00 - 00:40 (40 mins): Timed Practice - Build a mini dashboard that uses React Router for navigation, Redux for global user/settings state, and custom/built-in hooks for local component logic.\n  - 00:40 - 01:10 (30 mins): Revision - Review all topics (Hooks, Routing, Redux) to solidify foundational knowledge.\n  - 01:10 - 01:20 (10 mins): Break - Rest and clear mind.\n  - 01:20 - 01:30 (10 mins): Self-Assessment - Complete a quick syntax and concept check across all three learned pillars."
+      },
+      "checkedAt": "2026-12-14T12:02:12.965Z"
+    },
+    {
+      "week": "week-2",
+      "method": "POST",
+      "route": "/api/plans/confirm",
+      "request": {
+        "goalId": "6b1fdab1da62d821e79f6719",
+        "goalVersion": "2026-12-14T12:01:53.718Z",
+        "generatedPlan": "Day 1 (2026-12-14): Introduction to React Hooks\n- Available Hours: 1.5 hours\n- Daily Objective: Understand and apply core React Hooks (useState and useEffect) at a beginner level.\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Concepts of functional components, state management using `useState`, and side effects using `useEffect`.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Build a simple counter and a data-fetching component to practice hooks.\n  - 01:15 - 01:25 (10 mins): Revision - Review written code and document how dependency arrays work in `useEffect`.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Verify if state updates trigger re-renders correctly.\n\nDay 2 (2026-12-15): Advanced Hooks (useContext and useRef)\n- Available Hours: 1.5 hours\n- Daily Objective: Learn how to manage global component state with `useContext` and access DOM elements using `useRef`.\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Theory of context creation, provider wrapping, consuming context, and reference persistence.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Implement a basic theme switcher (Dark/Light mode) using `useContext` and a focus input using `useRef`.\n  - 01:15 - 01:25 (10 mins): Revision - Trace data flow through context providers and consumers.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Test if components re-render appropriately upon context value changes.\n\nDay 3 (2026-12-16): Client-Side Routing with React Router\n- Available Hours: 1.5 hours\n- Daily Objective: Master single-page application navigation using React Router (BrowserRouter, Routes, Route, Link, and useParams).\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Concepts of client-side routing, defining paths, and handling dynamic URL parameters.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Build a multi-page app with a Home, About, and a dynamic Profile page taking user IDs via route parameters.\n  - 01:15 - 01:25 (10 mins): Revision - Review navigation links and route matching behavior.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Confirm links change views seamlessly without full browser reloads.\n\nDay 4 (2026-12-17): Introduction to State Management with Redux (Redux Toolkit)\n- Available Hours: 1.5 hours\n- Daily Objective: Understand Redux fundamentals and set up Redux Toolkit (configureStore, createSlice, useDispatch, useSelector).\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Redux architecture, single source of truth, actions, reducers, and store setup using Redux Toolkit.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Create a Redux slice for a shopping cart and connect components using selectors and dispatch hooks.\n  - 01:15 - 01:25 (10 mins): Revision - Review the cycle of dispatching actions and updating state in the store.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Verify state changes reflect accurately inside the UI components.\n\nDay 5 (2026-12-18): Comprehensive Integration and Final Revision\n- Available Hours: 1.5 hours\n- Daily Objective: Combine Hooks, Routing, and Redux into a cohesive miniature project and perform final self-assessment.\n- Schedule:\n  - 00:00 - 00:40 (40 mins): Timed Practice - Build a mini dashboard that uses React Router for navigation, Redux for global user/settings state, and custom/built-in hooks for local component logic.\n  - 00:40 - 01:10 (30 mins): Revision - Review all topics (Hooks, Routing, Redux) to solidify foundational knowledge.\n  - 01:10 - 01:20 (10 mins): Break - Rest and clear mind.\n  - 01:20 - 01:30 (10 mins): Self-Assessment - Complete a quick syntax and concept check across all three learned pillars."
+      },
+      "status": 201,
+      "response": {
+        "goalId": "6b1fdab1da62d821e79f6719",
+        "title": "React study plan",
+        "generatedPlan": "Day 1 (2026-12-14): Introduction to React Hooks\n- Available Hours: 1.5 hours\n- Daily Objective: Understand and apply core React Hooks (useState and useEffect) at a beginner level.\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Concepts of functional components, state management using `useState`, and side effects using `useEffect`.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Build a simple counter and a data-fetching component to practice hooks.\n  - 01:15 - 01:25 (10 mins): Revision - Review written code and document how dependency arrays work in `useEffect`.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Verify if state updates trigger re-renders correctly.\n\nDay 2 (2026-12-15): Advanced Hooks (useContext and useRef)\n- Available Hours: 1.5 hours\n- Daily Objective: Learn how to manage global component state with `useContext` and access DOM elements using `useRef`.\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Theory of context creation, provider wrapping, consuming context, and reference persistence.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Implement a basic theme switcher (Dark/Light mode) using `useContext` and a focus input using `useRef`.\n  - 01:15 - 01:25 (10 mins): Revision - Trace data flow through context providers and consumers.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Test if components re-render appropriately upon context value changes.\n\nDay 3 (2026-12-16): Client-Side Routing with React Router\n- Available Hours: 1.5 hours\n- Daily Objective: Master single-page application navigation using React Router (BrowserRouter, Routes, Route, Link, and useParams).\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Concepts of client-side routing, defining paths, and handling dynamic URL parameters.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Build a multi-page app with a Home, About, and a dynamic Profile page taking user IDs via route parameters.\n  - 01:15 - 01:25 (10 mins): Revision - Review navigation links and route matching behavior.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Confirm links change views seamlessly without full browser reloads.\n\nDay 4 (2026-12-17): Introduction to State Management with Redux (Redux Toolkit)\n- Available Hours: 1.5 hours\n- Daily Objective: Understand Redux fundamentals and set up Redux Toolkit (configureStore, createSlice, useDispatch, useSelector).\n- Schedule:\n  - 00:00 - 00:30 (30 mins): Learning - Redux architecture, single source of truth, actions, reducers, and store setup using Redux Toolkit.\n  - 00:30 - 01:15 (45 mins): Timed Practice - Create a Redux slice for a shopping cart and connect components using selectors and dispatch hooks.\n  - 01:15 - 01:25 (10 mins): Revision - Review the cycle of dispatching actions and updating state in the store.\n  - 01:25 - 01:30 (5 mins): Self-Assessment - Verify state changes reflect accurately inside the UI components.\n\nDay 5 (2026-12-18): Comprehensive Integration and Final Revision\n- Available Hours: 1.5 hours\n- Daily Objective: Combine Hooks, Routing, and Redux into a cohesive miniature project and perform final self-assessment.\n- Schedule:\n  - 00:00 - 00:40 (40 mins): Timed Practice - Build a mini dashboard that uses React Router for navigation, Redux for global user/settings state, and custom/built-in hooks for local component logic.\n  - 00:40 - 01:10 (30 mins): Revision - Review all topics (Hooks, Routing, Redux) to solidify foundational knowledge.\n  - 01:10 - 01:20 (10 mins): Break - Rest and clear mind.\n  - 01:20 - 01:30 (10 mins): Self-Assessment - Complete a quick syntax and concept check across all three learned pillars.",
+        "source": "ai",
+        "_id": "6b1fdac5da62d821e79f671a",
+        "tasks": [],
+        "createdAt": "2026-12-14T12:02:13.180Z",
+        "updatedAt": "2026-12-14T12:02:13.180Z",
+        "__v": 0
+      },
+      "checkedAt": "2026-12-14T12:02:13.201Z"
+    },
+    {
+      "week": "week-2",
+      "method": "POST",
+      "route": "/api/profiles",
+      "request": {
+        "role": "Frontend Developer",
+        "experienceLevel": "Intermediate",
+        "topics": [
+          "JavaScript",
+          "React",
+          "browser APIs"
+        ]
+      },
+      "status": 201,
+      "response": {
+        "role": "Frontend Developer",
+        "experienceLevel": "Intermediate",
+        "topics": [
+          "JavaScript",
+          "React",
+          "browser APIs"
+        ],
+        "_id": "6b1fdac5da62d821e79f671b",
+        "createdAt": "2026-12-14T12:02:13.491Z",
+        "updatedAt": "2026-12-14T12:02:13.491Z",
+        "__v": 0
+      },
+      "checkedAt": "2026-12-14T12:02:13.512Z"
+    },
+    {
+      "week": "week-2",
+      "method": "POST",
+      "route": "/api/practice/generate",
+      "request": {
+        "profileId": "6b1fdac5da62d821e79f671b",
+        "questionCount": 5
+      },
+      "status": 201,
+      "response": {
+        "profileId": "6b1fdac5da62d821e79f671b",
+        "questionsText": "1. Explain how the JavaScript event loop handles microtasks (such as Promise callbacks) versus macrotasks (such as setTimeout). If you trigger a Promise resolution inside a setTimeout callback, which queue processes first and why?\n\n2. In a React functional component, you have a click handler that executes the following code:\n```jsx\nconst [count, setCount] = useState(0);\n\nconst handleClick = () => {\n  setCount(count + 1);\n  setCount(count + 1);\n};\n```\nIf `count` starts at 0, what will its value be after `handleClick` runs, and how does React's batching mechanism produce this result? Contrast this with passing a functional updater to `setCount`.\n\n3. How do you use the Intersection Observer API to implement lazy loading for images in a web application? What are the performance advantages of this approach compared to listening to window scroll events?\n\n4. You are debugging a React component where a `useEffect` hook triggers an infinite render loop when fetching data from an API. The code looks like this:\n```jsx\nconst [data, setData] = useState(null);\n\nuseEffect(() => {\n  fetch('https://api.example.com/data')\n    .then(res => res.json())\n    .then(json => setData(json));\n}, [data]);\n```\nAnalyze the technical premise of this code: identify why the infinite loop occurs, explain how the dependency array dictates this behavior, and provide the correct implementation.\n\n5. What is event delegation in the DOM, and how does it leverage event bubbling? Provide a practical scenario where using event delegation is more efficient than attaching individual event listeners to multiple child elements.",
+        "_id": "6b1fdad6da62d821e79f671c",
+        "createdAt": "2026-12-14T12:02:30.668Z",
+        "updatedAt": "2026-12-14T12:02:30.668Z",
+        "__v": 0
+      },
+      "checkedAt": "2026-12-14T12:02:30.704Z"
+    },
+    {
+      "week": "week-2",
+      "method": "POST",
+      "route": "/api/practice/review",
+      "request": {
+        "profileId": "6b1fdac5da62d821e79f671b",
+        "question": "Explain closures",
+        "answer": "A closure is a function together with its lexical environment. It retains access to outer variables even after the outer function returns."
+      },
+      "status": 201,
+      "response": {
+        "profileId": "6b1fdac5da62d821e79f671b",
+        "question": "Explain closures",
+        "answer": "A closure is a function together with its lexical environment. It retains access to outer variables even after the outer function returns.",
+        "feedback": "**Correctness:**\nCorrect. The candidate accurately defines a closure as a function combined with its lexical environment and correctly notes that it retains access to outer variables even after the outer function has executed and returned.\n\n**Missing concepts:**\n* Practical use cases (e.g., data privacy/encapsulation, factory functions, or creating private variables).\n* Mentioning lexical scope or how inner functions look up variables when outer execution contexts are gone.\n\n**Reasoning:**\nThe candidate's answer is concise and conceptually accurate, hitting the primary definition of a closure in JavaScript. However, as an intermediate Frontend Developer, the answer could be strengthened by mentioning why closures are useful in real-world React or JavaScript code.\n\n**One concrete improvement:**\nAdd a brief, concrete code example or a common use case—such as data encapsulation/private state—to demonstrate how closures are applied in practice.\n\n**Suggested answer:**\n\"A closure is a function that remembers and has access to variables in its outer (lexical) scope, even after that outer function has finished executing and returned. This is commonly used in JavaScript for data privacy and encapsulation, allowing you to create private variables that cannot be accessed directly from the outside.\"",
+        "_id": "6b1fdae7da62d821e79f671d",
+        "createdAt": "2026-12-14T12:02:47.656Z",
+        "updatedAt": "2026-12-14T12:02:47.656Z",
+        "__v": 0
+      },
+      "checkedAt": "2026-12-14T12:02:47.707Z"
+    },
+    {
+      "week": "week-2",
+      "method": "POST",
+      "route": "/api/rubrics",
+      "request": {
+        "title": "Express project rubric",
+        "criteria": [
+          {
+            "name": "Functionality",
+            "description": "Required features supported by supplied evidence."
+          },
+          {
+            "name": "Validation",
+            "description": "Validate request fields and reject invalid input."
+          },
+          {
+            "name": "Error handling",
+            "description": "Handle upstream and database errors without false success."
+          },
+          {
+            "name": "Code organization",
+            "description": "Separate routes, services, prompts and models."
+          }
+        ],
+        "assignmentInstructions": "Build a validated Express API with clear errors and separate service modules."
+      },
+      "status": 201,
+      "response": {
+        "title": "Express project rubric",
+        "criteria": [
+          {
+            "name": "Functionality",
+            "description": "Required features supported by supplied evidence.",
+            "_id": "6b1fdae7da62d821e79f671f"
+          },
+          {
+            "name": "Validation",
+            "description": "Validate request fields and reject invalid input.",
+            "_id": "6b1fdae7da62d821e79f6720"
+          },
+          {
+            "name": "Error handling",
+            "description": "Handle upstream and database errors without false success.",
+            "_id": "6b1fdae7da62d821e79f6721"
+          },
+          {
+            "name": "Code organization",
+            "description": "Separate routes, services, prompts and models.",
+            "_id": "6b1fdae7da62d821e79f6722"
+          }
+        ],
+        "assignmentInstructions": "Build a validated Express API with clear errors and separate service modules.",
+        "_id": "6b1fdae7da62d821e79f671e",
+        "createdAt": "2026-12-14T12:02:47.994Z",
+        "updatedAt": "2026-12-14T12:02:47.994Z",
+        "__v": 0
+      },
+      "checkedAt": "2026-12-14T12:02:48.032Z"
+    },
+    {
+      "week": "week-2",
+      "method": "POST",
+      "route": "/api/submissions",
+      "request": {
+        "rubricId": "6b1fdae7da62d821e79f671e",
+        "projectName": "Synthetic task tracker",
+        "summary": "An Express task API with create and list routes.",
+        "codeExcerpt": "app.post(\"/tasks\", (req, res) => { if (typeof req.body.title !== \"string\" || !req.body.title.trim()) return res.status(400).json({error: \"Title required\"}); res.status(201).json({title: req.body.title.trim()}); });"
+      },
+      "status": 201,
+      "response": {
+        "rubricId": "6b1fdae7da62d821e79f671e",
+        "projectName": "Synthetic task tracker",
+        "summary": "An Express task API with create and list routes.",
+        "codeExcerpt": "app.post(\"/tasks\", (req, res) => { if (typeof req.body.title !== \"string\" || !req.body.title.trim()) return res.status(400).json({error: \"Title required\"}); res.status(201).json({title: req.body.title.trim()}); });",
+        "status": "pending",
+        "_id": "6b1fdae8da62d821e79f6727",
+        "createdAt": "2026-12-14T12:02:48.092Z",
+        "updatedAt": "2026-12-14T12:02:48.092Z",
+        "__v": 0
+      },
+      "checkedAt": "2026-12-14T12:02:48.112Z"
+    },
+    {
+      "week": "week-2",
+      "method": "POST",
+      "route": "/api/submissions/6b1fdae8da62d821e79f6727/reviews",
+      "request": {},
+      "status": 201,
+      "response": {
+        "submissionId": "6b1fdae8da62d821e79f6727",
+        "draftFeedback": "DRAFT — instructor review required.\n\nCriterion: Functionality\n- Observations: The submission provides an Express POST route at \"/tasks\" to create and return a task title based on summary and code excerpt.\n- Missing evidence: No implementation evidence for listing tasks is shown in the provided excerpt beyond the textual summary.\n- Actionable improvements: Implement and supply code for all required routes (such as listing tasks) to fully support requested functionality.\n\nCriterion: Validation\n- Observations: The code excerpt checks that `req.body.title` is a string and not empty after trimming, returning a 400 status code with an error message when invalid.\n- Missing evidence: No validation evidence for fields other than `title` is provided.\n- Actionable improvements: Ensure all incoming request fields across all endpoints include explicit validation checks.\n\nCriterion: Error handling\n- Observations: The submission demonstrates basic validation error handling returning a 400 status.\n- Missing evidence: No evidence of handling upstream or database errors (e.g., try/catch blocks or database failure handling) is present in the provided code excerpt.\n- Actionable improvements: Add robust error handling for database queries and external services to prevent false successes and unhandled promise rejections.\n\nCriterion: Code organization\n- Observations: The provided code excerpt places the route handler logic directly inline within the main application setup (`app.post`).\n- Missing evidence: No evidence of separate routes, services, prompts, or models is present in the provided excerpt; this is a summary-only submission for structural patterns.\n- Actionable improvements: Refactor the application to separate concerns by moving route definitions, business logic/services, and data models into dedicated modules.",
+        "status": "draft",
+        "_id": "6b1fdaf8da62d821e79f672c",
+        "createdAt": "2026-12-14T12:03:04.894Z",
+        "updatedAt": "2026-12-14T12:03:04.894Z",
+        "__v": 0
+      },
+      "checkedAt": "2026-12-14T12:03:04.949Z"
+    },
+    {
+      "week": "week-2",
+      "method": "PATCH",
+      "route": "/api/reviews/6b1fdaf8da62d821e79f672c/approve",
+      "request": {
+        "finalFeedback": "DRAFT — instructor review required.\n\nCriterion: Functionality\n- Observations: The submission provides an Express POST route at \"/tasks\" to create and return a task title based on summary and code excerpt.\n- Missing evidence: No implementation evidence for listing tasks is shown in the provided excerpt beyond the textual summary.\n- Actionable improvements: Implement and supply code for all required routes (such as listing tasks) to fully support requested functionality.\n\nCriterion: Validation\n- Observations: The code excerpt checks that `req.body.title` is a string and not empty after trimming, returning a 400 status code with an error message when invalid.\n- Missing evidence: No validation evidence for fields other than `title` is provided.\n- Actionable improvements: Ensure all incoming request fields across all endpoints include explicit validation checks.\n\nCriterion: Error handling\n- Observations: The submission demonstrates basic validation error handling returning a 400 status.\n- Missing evidence: No evidence of handling upstream or database errors (e.g., try/catch blocks or database failure handling) is present in the provided code excerpt.\n- Actionable improvements: Add robust error handling for database queries and external services to prevent false successes and unhandled promise rejections.\n\nCriterion: Code organization\n- Observations: The provided code excerpt places the route handler logic directly inline within the main application setup (`app.post`).\n- Missing evidence: No evidence of separate routes, services, prompts, or models is present in the provided excerpt; this is a summary-only submission for structural patterns.\n- Actionable improvements: Refactor the application to separate concerns by moving route definitions, business logic/services, and data models into dedicated modules.\n\nVerification note: Review the suggested changes before submission."
+      },
+      "status": 200,
+      "response": {
+        "_id": "6b1fdaf8da62d821e79f672c",
+        "submissionId": "6b1fdae8da62d821e79f6727",
+        "draftFeedback": "DRAFT — instructor review required.\n\nCriterion: Functionality\n- Observations: The submission provides an Express POST route at \"/tasks\" to create and return a task title based on summary and code excerpt.\n- Missing evidence: No implementation evidence for listing tasks is shown in the provided excerpt beyond the textual summary.\n- Actionable improvements: Implement and supply code for all required routes (such as listing tasks) to fully support requested functionality.\n\nCriterion: Validation\n- Observations: The code excerpt checks that `req.body.title` is a string and not empty after trimming, returning a 400 status code with an error message when invalid.\n- Missing evidence: No validation evidence for fields other than `title` is provided.\n- Actionable improvements: Ensure all incoming request fields across all endpoints include explicit validation checks.\n\nCriterion: Error handling\n- Observations: The submission demonstrates basic validation error handling returning a 400 status.\n- Missing evidence: No evidence of handling upstream or database errors (e.g., try/catch blocks or database failure handling) is present in the provided code excerpt.\n- Actionable improvements: Add robust error handling for database queries and external services to prevent false successes and unhandled promise rejections.\n\nCriterion: Code organization\n- Observations: The provided code excerpt places the route handler logic directly inline within the main application setup (`app.post`).\n- Missing evidence: No evidence of separate routes, services, prompts, or models is present in the provided excerpt; this is a summary-only submission for structural patterns.\n- Actionable improvements: Refactor the application to separate concerns by moving route definitions, business logic/services, and data models into dedicated modules.",
+        "status": "approved",
+        "createdAt": "2026-12-14T12:03:04.894Z",
+        "updatedAt": "2026-12-14T12:03:05.190Z",
+        "__v": 0,
+        "finalFeedback": "DRAFT — instructor review required.\n\nCriterion: Functionality\n- Observations: The submission provides an Express POST route at \"/tasks\" to create and return a task title based on summary and code excerpt.\n- Missing evidence: No implementation evidence for listing tasks is shown in the provided excerpt beyond the textual summary.\n- Actionable improvements: Implement and supply code for all required routes (such as listing tasks) to fully support requested functionality.\n\nCriterion: Validation\n- Observations: The code excerpt checks that `req.body.title` is a string and not empty after trimming, returning a 400 status code with an error message when invalid.\n- Missing evidence: No validation evidence for fields other than `title` is provided.\n- Actionable improvements: Ensure all incoming request fields across all endpoints include explicit validation checks.\n\nCriterion: Error handling\n- Observations: The submission demonstrates basic validation error handling returning a 400 status.\n- Missing evidence: No evidence of handling upstream or database errors (e.g., try/catch blocks or database failure handling) is present in the provided code excerpt.\n- Actionable improvements: Add robust error handling for database queries and external services to prevent false successes and unhandled promise rejections.\n\nCriterion: Code organization\n- Observations: The provided code excerpt places the route handler logic directly inline within the main application setup (`app.post`).\n- Missing evidence: No evidence of separate routes, services, prompts, or models is present in the provided excerpt; this is a summary-only submission for structural patterns.\n- Actionable improvements: Refactor the application to separate concerns by moving route definitions, business logic/services, and data models into dedicated modules.\n\nVerification note: Review the suggested changes before submission."
+      },
+      "checkedAt": "2026-12-14T12:03:05.225Z"
+    }
+  ]
+}

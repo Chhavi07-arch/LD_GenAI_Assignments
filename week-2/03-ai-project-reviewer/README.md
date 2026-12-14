@@ -16,4 +16,16 @@ The rubric and untrusted submission evidence are separately labeled in the promp
 
 Drafting does not approve anything. **Approve this feedback** is a separate instructor action. It atomically saves `finalFeedback`, marks the review approved and marks the submission reviewed, retaining `draftFeedback`. Additional drafts can be generated without changing an approved record.
 
-Automated cases: summary-only context, draft persistence, explicit edited approval, repeat/concurrent approval, missing references, invalid criteria, empty feedback, failed generation and new drafts preserving approval. React tests verify that drafting never triggers approval and that edited final text is saved separately. Semantic grounding of live model feedback remains pending credentials.
+Automated cases: summary-only context, draft persistence, explicit edited approval, repeat/concurrent approval, missing references, invalid criteria, empty feedback, failed generation and new drafts preserving approval. React tests verify that drafting never triggers approval and that edited final text is saved separately. The live draft was checked against the supplied snippet and saved rubric; see the live review below.
+
+## Browser evidence
+
+Actual responses from the configured providers and real local applications. [Full weekly gallery](../SCREENSHOTS.md) · [Live verification review](../evidence/LIVE-REVIEW.md).
+
+Live model output prior to the separate approval action.
+
+![Generated review remains a draft](../evidence/screenshots/07-project-draft.png)
+
+The verification exercises the approval control; this is not an actual instructor assessment.
+
+![Approval transition with synthetic data](../evidence/screenshots/08-project-approved.png)

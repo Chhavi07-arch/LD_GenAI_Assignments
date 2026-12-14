@@ -23,7 +23,10 @@
     "ui:week3": "vite --config week-3/02-multi-chat-frontend/vite.config.js",
     "build:week3": "vite build --config week-3/02-multi-chat-frontend/vite.config.js",
     "demo:memory": "node week-3/01-memory-enabled-tutor/demo.js",
-    "test:week3": "node --test week-3/tests/*.test.js"
+    "test:week3": "node --test week-3/tests/*.test.js",
+    "screenshots": "node scripts/capture-evidence.js",
+    "live:week1": "node week-1/run-live.js",
+    "live:memory": "node scripts/live-memory.js"
   },
   "dependencies": {
     "@google/genai": "3.9.0",
@@ -45,6 +48,7 @@
     "@vitejs/plugin-react": "^6.3.1",
     "jsdom": "^27.0.1",
     "mongodb-memory-server": "^12.0.0",
+    "playwright-core": "^1.66.0",
     "supertest": "^7.2.2",
     "vite": "^8.4.3",
     "vitest": "^5.1.2"

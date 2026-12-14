@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useId, cloneElement } from "react";
 export function useTask() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -25,12 +25,16 @@ export const ErrorNotice = ({ error }) =>
 export const Output = ({ children }) => (
   <pre className="output">{children}</pre>
 );
-export const Field = ({ label, children }) => (
-  <label className="field">
-    <span>{label}</span>
-    {children}
-  </label>
-);
+export function Field({ label, children }) {
+  const generatedId = useId();
+  const id = children.props.id || generatedId;
+  return (
+    <div className="field">
+      <label htmlFor={id}>{label}</label>
+      {cloneElement(children, { id })}
+    </div>
+  );
+}
 export const splitTopics = (value) =>
   value
     .split(",")

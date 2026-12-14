@@ -1,0 +1,165 @@
+
+> ld-genai-assignments@1.0.0 test
+> npm run test:week1 && npm run test:week2 && npm run test:week3 && npm run test:ui
+
+
+> ld-genai-assignments@1.0.0 test:week1
+> node --test week-1/tests/*.test.js
+
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"fees"}}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"examination"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_expense_breakdown","input":{}}
+{"event":"tool_execution","name":"get_budget_status","input":{"proposedAmount":8000}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+✔ real agent executes two university lookups before returning final text (61.165125ms)
+✔ real multi-tool expense execution supplies deterministic amounts to model (13.467125ms)
+✔ required research cannot silently succeed without a tool execution (4.792541ms)
+✔ /support/reply: valid request returns only final text (injected provider) (58.372792ms)
+✔ /support/reply: missing input never invokes provider (6.586833ms)
+✔ /support/reply: invalid field never invokes provider (3.665542ms)
+✔ /support/reply: malformed JSON returns 400 (3.696542ms)
+✔ /support/reply: provider failure returns sanitized 502 (2.94625ms)
+✔ /support/reply: empty provider answer returns 502 (2.519916ms)
+✔ /support/reply: oversized input rejected before provider (2.609083ms)
+✔ /interview/evaluate: valid request returns only final text (injected provider) (3.713125ms)
+✔ /interview/evaluate: missing input never invokes provider (3.806125ms)
+✔ /interview/evaluate: invalid field never invokes provider (3.5315ms)
+✔ /interview/evaluate: malformed JSON returns 400 (2.699917ms)
+✔ /interview/evaluate: provider failure returns sanitized 502 (2.51925ms)
+✔ /interview/evaluate: empty provider answer returns 502 (2.290542ms)
+✔ /interview/evaluate: oversized input rejected before provider (1.79325ms)
+✔ /career/analyze: valid request returns only final text (injected provider) (3.175042ms)
+✔ /career/analyze: missing input never invokes provider (2.114084ms)
+✔ /career/analyze: invalid field never invokes provider (2.466084ms)
+✔ /career/analyze: malformed JSON returns 400 (2.53375ms)
+✔ /career/analyze: provider failure returns sanitized 502 (2.127208ms)
+✔ /career/analyze: empty provider answer returns 502 (2.226541ms)
+✔ /career/analyze: oversized input rejected before provider (1.68ms)
+✔ /helpdesk/chat: valid request returns only final text (injected provider) (2.61775ms)
+✔ /helpdesk/chat: missing input never invokes provider (1.708125ms)
+✔ /helpdesk/chat: invalid field never invokes provider (1.52275ms)
+✔ /helpdesk/chat: malformed JSON returns 400 (1.545083ms)
+✔ /helpdesk/chat: provider failure returns sanitized 502 (1.537625ms)
+✔ /helpdesk/chat: empty provider answer returns 502 (1.704667ms)
+✔ /helpdesk/chat: oversized input rejected before provider (1.436458ms)
+✔ /expenses/chat: valid request returns only final text (injected provider) (1.495583ms)
+✔ /expenses/chat: missing input never invokes provider (1.591292ms)
+✔ /expenses/chat: invalid field never invokes provider (2.26425ms)
+✔ /expenses/chat: malformed JSON returns 400 (1.662ms)
+✔ /expenses/chat: provider failure returns sanitized 502 (1.671708ms)
+✔ /expenses/chat: empty provider answer returns 502 (1.355542ms)
+✔ /expenses/chat: oversized input rejected before provider (1.523ms)
+✔ /shopping/chat: valid request returns only final text (injected provider) (1.392792ms)
+✔ /shopping/chat: missing input never invokes provider (1.553625ms)
+✔ /shopping/chat: invalid field never invokes provider (1.526459ms)
+✔ /shopping/chat: malformed JSON returns 400 (1.4085ms)
+✔ /shopping/chat: provider failure returns sanitized 502 (1.300708ms)
+✔ /shopping/chat: empty provider answer returns 502 (1.174958ms)
+✔ /shopping/chat: oversized input rejected before provider (1.453167ms)
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"library"}}
+{"event":"tool_execution","name":"get_total_expenses","input":{}}
+{"event":"tool_execution","name":"get_category_expenses","input":{"category":"food"}}
+{"event":"tool_execution","name":"get_expense_breakdown","input":{}}
+{"event":"tool_execution","name":"get_budget_status","input":{"proposedAmount":8000}}
+{"event":"tool_execution","name":"search_product","input":{"productName":"MacBook Air"}}
+{"event":"tool_execution","name":"filter_products","input":{"category":"laptop","maxPrice":60000}}
+{"event":"tool_execution","name":"check_stock","input":{"productName":"Dell Inspiron"}}
+✔ university: normalize aliases and preserve scholarship qualification (1.305041ms)
+✔ university tool validates types and executes actual lookup (12.029542ms)
+✔ expenses: all reference totals, empty data and unknown category (1.012375ms)
+✔ expenses: exact remaining, proposed purchase and exceeded budget (0.299291ms)
+✔ all four expense tools execute and validate proposed amount (2.193458ms)
+✔ shopping: inclusive price, RAM and unavailable product metadata (0.265083ms)
+✔ shopping: bundle price, repeated IDs, unavailable and unknown products (0.289416ms)
+✔ shopping tool validation and all three required tools execute (2.29425ms)
+✔ only final assistant text is returned; tool and reasoning blocks excluded (0.862375ms)
+✔ search evidence: provider error objects and empty results cannot count as evidence (0.502917ms)
+✔ search evidence: final source links must have been retrieved (0.550334ms)
+ℹ tests 56
+ℹ suites 0
+ℹ pass 56
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1681.838959
+
+> ld-genai-assignments@1.0.0 test:week2
+> node --test week-2/tests/*.test.js
+
+✔ planner: 5 inclusive UTC days, 7.5 hours; preview/regenerate never save (1637.872542ms)
+✔ planner: today gives one day; past and >30 days reject before AI (37.566083ms)
+✔ planner: confirm saves student-edited text without another model call (22.411417ms)
+✔ planner: edited goal invalidates preview and confirmation rechecks dates (32.456167ms)
+✔ planner: invalid/unknown IDs, blank/too long plans and nonexistent calendar dates (52.468375ms)
+✔ planner: provider failure/empty output creates no plan (16.9195ms)
+✔ interview: create/list profiles, generate and persist questions from saved profile (43.763208ms)
+✔ interview: invalid profile, count and unknown profile never call AI (16.116917ms)
+✔ interview: successful review persists and remains after new app instance (19.992166ms)
+✔ interview: adversarial answer is passed as data with saved profile (16.609209ms)
+✔ interview: failures and empty output do not persist practice or review (17.667875ms)
+✔ interview: missing profile history is 404 and blank answer is 400 (9.40375ms)
+✔ reviewer: draft persists separately without approval or submission transition (23.059584ms)
+(node:78486) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:78486) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+✔ reviewer: explicit approval saves edited final separately and marks submission (32.714417ms)
+(node:78486) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(node:78486) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(node:78486) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+✔ reviewer: two concurrent approvals result in one success and one conflict (40.716084ms)
+✔ reviewer: missing references and malformed input return 404/400 (13.336625ms)
+✔ reviewer: failed generation persists nothing; new drafts never overwrite approval (30.4945ms)
+✔ database unavailable returns controlled 500, not false success (21.598333ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3498.710125
+
+> ld-genai-assignments@1.0.0 test:week3
+> node --test week-3/tests/*.test.js
+
+✔ stateless and single-array stages expose their different model inputs (2.6125ms)
+✔ Map: A and B histories isolate preferences and include previous assistant (110.150166ms)
+✔ Map: clearing A removes only A; reuse has empty context (8.887084ms)
+✔ Map: new server store starts empty; callers cannot mutate stored arrays (0.246916ms)
+✔ Map: invalid IDs, blank prompts and oversized prompts never invoke model (21.707167ms)
+✔ Map: provider failure and empty response leave successful history unchanged (7.132083ms)
+✔ Map: simultaneous same-ID turns serialize and second sees first reply (6.013458ms)
+✔ Map: failed turn releases the queue and next valid turn succeeds (7.264292ms)
+✔ Mongo: first turn creates metadata + pair, second preserves title and passes four messages (1660.728625ms)
+✔ Mongo: different ID receives no other conversation history (47.534125ms)
+✔ Mongo: list and retrieval use no model; title truncated and activity sorted (51.836958ms)
+✔ Mongo: equal timestamps use ObjectId as deterministic chronological tie-breaker (21.958083ms)
+✔ Mongo: provider failure creates no fresh conversation and does not change existing history (32.678958ms)
+✔ Mongo: failed pair validation rolls back metadata and both messages (18.508ms)
+✔ Mongo: database read/write failures produce 500 rather than false success (29.226208ms)
+✔ Mongo: invalid input rejected before provider/database writes (15.612ms)
+✔ Mongo: actual server process restart reopens the same persisted history (3062.861416ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8415.619583
+
+> ld-genai-assignments@1.0.0 test:ui
+> vitest run
+
+
+ RUN  v5.1.2 <repository>
+
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  17:22:43
+   Duration  1.94s (tests 52%, environment 35%, setup 9%, import 3%, transform 1%)

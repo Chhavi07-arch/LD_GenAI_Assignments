@@ -7,9 +7,7 @@ Endpoint: `POST /career/analyze`.
 ```json
 {
   "targetRole": "Frontend Developer",
-  "currentSkills": [
-    "React"
-  ],
+  "currentSkills": ["React"],
   "experienceLevel": "Fresher",
   "location": "India"
 }
@@ -19,13 +17,25 @@ Success: HTTP 200 with a single `response` string. Invalid input: 400. Provider/
 
 ## Acceptance scenarios
 
-| Request | Expected behavior |
-| --- | --- |
-| Frontend Developer India | Search-backed role/location-specific roadmap and retrieved source links |
-| Backend Developer India | Search-backed role/location-specific roadmap and retrieved source links |
-| AI Engineer India | Search-backed role/location-specific roadmap and retrieved source links |
-| Backend Developer Germany | Search-backed role/location-specific roadmap and retrieved source links |
+| Request                           | Expected behavior                                                       |
+| --------------------------------- | ----------------------------------------------------------------------- |
+| Frontend Developer India          | Search-backed role/location-specific roadmap and retrieved source links |
+| Backend Developer India           | Search-backed role/location-specific roadmap and retrieved source links |
+| AI Engineer India                 | Search-backed role/location-specific roadmap and retrieved source links |
+| Backend Developer Germany         | Search-backed role/location-specific roadmap and retrieved source links |
 | Frontend Developer United Kingdom | Search-backed role/location-specific roadmap and retrieved source links |
-| missing role | Validation error |
+| missing role                      | Validation error                                                        |
 
-See the [Week 1 README](../README.md) for setup, automated test evidence and pending live checks.
+See the [Week 1 README](../README.md) for setup, automated tests and completed live checks.
+
+## Browser evidence
+
+Actual responses from the configured providers and real local applications. [Full weekly gallery](../SCREENSHOTS.md) · [Live verification review](../evidence/LIVE-REVIEW.md).
+
+Screenshot of an evidence viewer displaying the actual recorded response.
+
+![Frontend Developer India — HTTP 200](../evidence/screenshots/live-13-career.png)
+
+Screenshot of an evidence viewer displaying the actual recorded response.
+
+![Live Tavily search through the application tool](../evidence/screenshots/07-tavily-live-search.png)

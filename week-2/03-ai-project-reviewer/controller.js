@@ -101,7 +101,7 @@ export function registerProjects(app, { project = draftReview } = {}) {
         approved = await Review.findOneAndUpdate(
           { _id: id, status: "draft" },
           { $set: { finalFeedback, status: "approved" } },
-          { new: true, runValidators: true, session },
+          { returnDocument: "after", runValidators: true, session },
         );
         if (!approved) {
           const exists = await Review.exists({ _id: id }).session(session);

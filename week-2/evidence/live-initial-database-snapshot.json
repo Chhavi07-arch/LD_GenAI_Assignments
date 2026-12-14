@@ -1,0 +1,131 @@
+{
+  "mode": "Live Gemini with real temporary MongoDB; synthetic data",
+  "records": {
+    "studygoals": [
+      {
+        "_id": "6b1fd9eee4e96d539307b065",
+        "subject": "React",
+        "topics": [
+          "Hooks",
+          "Routing",
+          "Redux"
+        ],
+        "deadline": "2026-12-18T00:00:00.000Z",
+        "hoursPerDay": 1.5,
+        "proficiency": "Beginner",
+        "status": "active",
+        "createdAt": "2026-12-14T11:58:38.547Z",
+        "updatedAt": "2026-12-14T11:58:38.547Z",
+        "__v": 0
+      }
+    ],
+    "studyplans": [
+      {
+        "_id": "6b1fda01e4e96d539307b066",
+        "goalId": "6b1fd9eee4e96d539307b065",
+        "title": "React study plan",
+        "generatedPlan": "Day 1 (2026-12-14)\nObjective: Introduction to React Hooks (useState and useEffect) at a beginner level.\nSchedule:\n- 00:00 - 00:45 (45 mins): Learning - Understand component state using `useState` and side effects using `useEffect`.\n- 00:45 - 01:15 (30 mins): Timed Practice - Build a simple counter and a data-fetching component.\n- 01:15 - 01:30 (15 mins): Revision & Self-Assessment - Review code, test edge cases, and self-assess understanding of dependency arrays.\n\nDay 2 (2026-12-15)\nObjective: Advanced Beginner Hooks (useContext and Custom Hooks).\nSchedule:\n- 00:00 - 00:45 (45 mins): Learning - Explore global state sharing via `useContext` and how to encapsulate logic in custom hooks.\n- 00:45 - 01:15 (30 mins): Timed Practice - Implement a simple theme switcher using `useContext`.\n- 01:15 - 01:30 (15 mins): Revision & Self-Assessment - Review Day 1 and Day 2 hook concepts.\n\nDay 3 (2026-12-16)\nObjective: Client-Side Routing with React Router.\nSchedule:\n- 00:00 - 00:45 (45 mins): Learning - Understand Single Page Applications, `BrowserRouter`, `Routes`, `Route`, and `Link`.\n- 00:45 - 01:15 (30 mins): Timed Practice - Set up multi-page navigation with a Home, About, and NotFound route.\n- 01:15 - 01:30 (15 mins): Revision & Self-Assessment - Test route transitions and verify link behaviors.\n\nDay 4 (2026-12-17)\nObjective: Introduction to Redux Toolkit for Global State Management.\nSchedule:\n- 00:00 - 00:45 (45 mins): Learning - Understand Redux concepts (Store, Actions, Reducers) and Redux Toolkit setup (`configureStore`, `createSlice`).\n- 00:45 - 01:15 (30 mins): Timed Practice - Create a basic Redux slice for managing a shopping cart or user authentication state.\n- 01:15 - 01:30 (15 mins): Revision & Self-Assessment - Verify store connection and dispatch actions successfully.\n\nDay 5 (2026-12-18)\nObjective: Comprehensive Integration, Final Revision, and Capstone Practice.\nSchedule:\n- 00:00 - 00:45 (45 mins): Learning - Review how Hooks, Routing, and Redux work together in a modern React application.\n- 00:45 - 01:15 (30 mins): Timed Practice - Build a mini integrated feature combining routing with Redux state and hooks.\n- 01:15 - 01:30 (15 mins): Revision & Self-Assessment - Final review of all topics, code cleanup, and overall self-evaluation against beginner goals.",
+        "source": "ai",
+        "tasks": [],
+        "createdAt": "2026-12-14T11:58:57.226Z",
+        "updatedAt": "2026-12-14T11:58:57.226Z",
+        "__v": 0
+      }
+    ],
+    "interviewprofiles": [
+      {
+        "_id": "6b1fda01e4e96d539307b067",
+        "role": "Frontend Developer",
+        "experienceLevel": "Intermediate",
+        "topics": [
+          "JavaScript",
+          "React",
+          "browser APIs"
+        ],
+        "createdAt": "2026-12-14T11:58:57.575Z",
+        "updatedAt": "2026-12-14T11:58:57.575Z",
+        "__v": 0
+      }
+    ],
+    "practicesets": [
+      {
+        "_id": "6b1fda12e4e96d539307b068",
+        "profileId": "6b1fda01e4e96d539307b067",
+        "questionsText": "1. Explain the difference between `localStorage`, `sessionStorage`, and `IndexedDB`. In what scenarios would you choose `IndexedDB` over `localStorage` for a React application?\n\n2. Debug the following React component. Why does the count increment twice on every click, and how would you fix it using the functional form of `setState`?\n```jsx\nfunction Counter() {\n  const [count, setCount] = useState(0);\n\n  const handleClick = () => {\n    setCount(count + 1);\n    setCount(count + 1);\n  };\n\n  return <button onClick={handleClick}>Count: {count}</button>;\n}\n```\n\n3. How does JavaScript's event loop handle microtasks (like Promises) versus macrotasks (like `setTimeout`)? Provide an execution order example involving both and a `requestAnimationFrame` call.\n\n4. You need to implement infinite scrolling in a React application. Compare the performance implications of using the `Intersection Observer API` versus listening to the window `scroll` event with a throttled listener.\n\n5. How would you design a custom React hook `useLocalStorage` that synchronizes state across multiple browser tabs when `localStorage` changes, while avoiding infinite update loops?",
+        "createdAt": "2026-12-14T11:59:14.446Z",
+        "updatedAt": "2026-12-14T11:59:14.446Z",
+        "__v": 0
+      }
+    ],
+    "answerreviews": [
+      {
+        "_id": "6b1fda23e4e96d539307b069",
+        "profileId": "6b1fda01e4e96d539307b067",
+        "question": "Explain closures",
+        "answer": "A closure is a function together with its lexical environment. It retains access to outer variables even after the outer function returns.",
+        "feedback": "**Correctness**\nCorrect. The candidate's definition is accurate and captures the core technical essence of a closure in JavaScript.\n\n**Missing concepts**\nWhile the definition is correct, it lacks a bit of depth expected at an intermediate level. It would benefit from mentioning:\n* Lexical scoping (how functions remember the scope in which they were created, regardless of where they are executed).\n* A practical use case (e.g., data privacy/encapsulation, factory functions, or state retention).\n\n**Reasoning**\nThe candidate correctly identifies the two fundamental pillars of a closure: a function and its lexical environment, along with the behavior of retaining access to outer variables. However, providing a brief example or explaining *why* they are useful demonstrates a deeper, practical understanding rather than just rote memorization of a textbook definition.\n\n**One concrete improvement**\nAdd a brief, concrete code example or mention a common use case (like data privacy) to illustrate how closures are used in real-world React or JavaScript development.\n\n**Suggested answer**\n\"A closure is a function bundled together with references to its lexical environment. In JavaScript, closures allow an inner function to access the outer function's variables even after the outer function has finished executing and returned. This is commonly used for data privacy and encapsulation\u2014for example, creating private variables or state that cannot be accessed directly from the outside.\"",
+        "createdAt": "2026-12-14T11:59:31.932Z",
+        "updatedAt": "2026-12-14T11:59:31.932Z",
+        "__v": 0
+      }
+    ],
+    "rubrics": [
+      {
+        "_id": "6b1fda24e4e96d539307b06a",
+        "title": "Express project rubric",
+        "criteria": [
+          {
+            "name": "Functionality",
+            "description": "Required features supported by supplied evidence.",
+            "_id": "6b1fda24e4e96d539307b06b"
+          },
+          {
+            "name": "Validation",
+            "description": "Validate request fields and reject invalid input.",
+            "_id": "6b1fda24e4e96d539307b06c"
+          },
+          {
+            "name": "Error handling",
+            "description": "Handle upstream and database errors without false success.",
+            "_id": "6b1fda24e4e96d539307b06d"
+          },
+          {
+            "name": "Code organization",
+            "description": "Separate routes, services, prompts and models.",
+            "_id": "6b1fda24e4e96d539307b06e"
+          }
+        ],
+        "assignmentInstructions": "Build a validated Express API with clear errors and separate service modules.",
+        "createdAt": "2026-12-14T11:59:32.222Z",
+        "updatedAt": "2026-12-14T11:59:32.222Z",
+        "__v": 0
+      }
+    ],
+    "submissions": [
+      {
+        "_id": "6b1fda24e4e96d539307b073",
+        "rubricId": "6b1fda24e4e96d539307b06a",
+        "projectName": "Synthetic task tracker",
+        "summary": "An Express task API with create and list routes.",
+        "codeExcerpt": "app.post(\"/tasks\", (req, res) => { if (typeof req.body.title !== \"string\" || !req.body.title.trim()) return res.status(400).json({error: \"Title required\"}); res.status(201).json({title: req.body.title.trim()}); });",
+        "status": "reviewed",
+        "createdAt": "2026-12-14T11:59:32.302Z",
+        "updatedAt": "2026-12-14T11:59:50.926Z",
+        "__v": 0
+      }
+    ],
+    "reviews": [
+      {
+        "_id": "6b1fda36e4e96d539307b078",
+        "submissionId": "6b1fda24e4e96d539307b073",
+        "draftFeedback": "DRAFT \u2014 instructor review required.\n\nCriterion: Functionality\n- Observations: The submission provides an Express POST route at `/tasks` that accepts a title and responds with a 201 status and the created task. The summary mentions create and list routes.\n- Missing evidence: No list route code is present in the code excerpt to verify functionality for listing tasks.\n- Actionable improvements: Include the implementation code for the list route alongside the create route to support all required features.\n\nCriterion: Validation\n- Observations: The code excerpt checks that `req.body.title` is a string and that its trimmed value is not empty, returning a 400 status with an error message when invalid.\n- Missing evidence: No additional validation is demonstrated for other potential fields or request parameters beyond the title.\n- Actionable improvements: Ensure all incoming request fields are validated using similar explicit checks and return appropriate 400-level error responses for invalid inputs.\n\nCriterion: Error handling\n- Observations: The code handles missing or invalid title input by returning a 400 status and an error JSON response.\n- Missing evidence: No evidence of handling database errors, upstream errors, or try-catch blocks for asynchronous operations is present in the submission.\n- Actionable improvements: Implement robust error handling (such as try-catch blocks or error-handling middleware) to catch database and upstream failures without returning false successes.\n\nCriterion: Code organization\n- Observations: The single code excerpt places route handling and validation logic directly inline within an `app.post` callback.\n- Missing evidence: There is no evidence of separating routes, services, prompts, or models into distinct modules or files.\n- Actionable improvements: Refactor the application by moving business logic into separate service modules, database interactions into models, and routing logic into dedicated route files.\n\nSummary-only submission note: The submission relies heavily on a summary (\"An Express task API with create and list routes\") with very limited code excerpt evidence provided for review.",
+        "status": "approved",
+        "createdAt": "2026-12-14T11:59:50.137Z",
+        "updatedAt": "2026-12-14T11:59:50.826Z",
+        "__v": 0,
+        "finalFeedback": "DRAFT \u2014 instructor review required.\n\nCriterion: Functionality\n- Observations: The submission provides an Express POST route at `/tasks` that accepts a title and responds with a 201 status and the created task. The summary mentions create and list routes.\n- Missing evidence: No list route code is present in the code excerpt to verify functionality for listing tasks.\n- Actionable improvements: Include the implementation code for the list route alongside the create route to support all required features.\n\nCriterion: Validation\n- Observations: The code excerpt checks that `req.body.title` is a string and that its trimmed value is not empty, returning a 400 status with an error message when invalid.\n- Missing evidence: No additional validation is demonstrated for other potential fields or request parameters beyond the title.\n- Actionable improvements: Ensure all incoming request fields are validated using similar explicit checks and return appropriate 400-level error responses for invalid inputs.\n\nCriterion: Error handling\n- Observations: The code handles missing or invalid title input by returning a 400 status and an error JSON response.\n- Missing evidence: No evidence of handling database errors, upstream errors, or try-catch blocks for asynchronous operations is present in the submission.\n- Actionable improvements: Implement robust error handling (such as try-catch blocks or error-handling middleware) to catch database and upstream failures without returning false successes.\n\nCriterion: Code organization\n- Observations: The single code excerpt places route handling and validation logic directly inline within an `app.post` callback.\n- Missing evidence: There is no evidence of separating routes, services, prompts, or models into distinct modules or files.\n- Actionable improvements: Refactor the application by moving business logic into separate service modules, database interactions into models, and routing logic into dedicated route files.\n\nSummary-only submission note: The submission relies heavily on a summary (\"An Express task API with create and list routes\") with very limited code excerpt evidence provided for review.\n\nVerification note: Review the suggested changes before submission."
+      }
+    ]
+  },
+  "note": "Historical first browser run. One interview question asserted incorrect React batching behavior; prompts were refined and the final run is in live-database-snapshot.json."
+}

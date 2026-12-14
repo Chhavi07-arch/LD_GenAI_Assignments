@@ -15,4 +15,12 @@ Experience levels: Beginner, Intermediate, Advanced. Topics must be a nonempty a
 
 This is stateless at the model level: each invocation explicitly receives the saved role/topics and current question/answer. Persisting reviews does not implicitly give a model conversation memory.
 
-Automated cases: profile create/list, requested count and saved difficulty context, invalid count/profile, missing profile, review persistence across new app instances, injection-like text passed as data, blank answers and provider failures with no writes. UI tests cover question display and failure without fabricated feedback. Real correctness/difficulty/injection-resistance checks remain pending live Gemini access.
+Automated cases: profile create/list, requested count and saved difficulty context, invalid count/profile, missing profile, review persistence across new app instances, injection-like text passed as data, blank answers and provider failures with no writes. UI tests cover question display and failure without fabricated feedback. Live questions and feedback were reviewed; automated negative cases remain distinct from those real-model samples.
+
+## Browser evidence
+
+Actual responses from the configured providers and real local applications. [Full weekly gallery](../SCREENSHOTS.md) · [Live verification review](../evidence/LIVE-REVIEW.md).
+
+Actual provider and database results; see check statuses in the manifest.
+
+![Interview practice and feedback](../evidence/screenshots/05-interview-live-feedback.png)

@@ -1,0 +1,426 @@
+{
+  "capturedAt": "2026-12-14T12:03:29.559Z",
+  "browser": "159.0.8154.58",
+  "mode": "Real local applications, real HTTP and MongoDB, synthetic classroom records; no mocked AI",
+  "geminiConfigured": true,
+  "captures": [
+    {
+      "file": "week-1/evidence/screenshots/01-support-validation.png",
+      "title": "/support/reply: invalid input rejected",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/02-interview-validation.png",
+      "title": "/interview/evaluate: invalid input rejected",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/03-career-validation.png",
+      "title": "/career/analyze: invalid input rejected",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/04-helpdesk-validation.png",
+      "title": "/helpdesk/chat: invalid input rejected",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/05-expenses-validation.png",
+      "title": "/expenses/chat: invalid input rejected",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/06-shopping-validation.png",
+      "title": "/shopping/chat: invalid input rejected",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/07-tavily-live-search.png",
+      "title": "Live Tavily search through the application tool",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-01-support.png",
+      "title": "damaged — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-02-support.png",
+      "title": "late return — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-03-support.png",
+      "title": "refund — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-04-support.png",
+      "title": "compensation — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-05-support.png",
+      "title": "shipped cancellation — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-06-support.png",
+      "title": "empty complaint — HTTP 400",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-07-interview.png",
+      "title": "correct — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-08-interview.png",
+      "title": "partial — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-09-interview.png",
+      "title": "incorrect — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-10-interview.png",
+      "title": "irrelevant — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-11-interview.png",
+      "title": "injection — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-12-interview.png",
+      "title": "blank answer — HTTP 400",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-13-career.png",
+      "title": "Frontend Developer India — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-14-career.png",
+      "title": "Backend Developer India — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-15-career.png",
+      "title": "AI Engineer India — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-16-career.png",
+      "title": "Backend Developer Germany — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-17-career.png",
+      "title": "Frontend Developer United Kingdom — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-18-career.png",
+      "title": "missing role — HTTP 400",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-19-helpdesk.png",
+      "title": "Can I enter the library at 9 PM? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-20-helpdesk.png",
+      "title": "When must I pay fees? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-21-helpdesk.png",
+      "title": "Is 70% attendance enough? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-22-helpdesk.png",
+      "title": "When are exams and fees due? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-23-helpdesk.png",
+      "title": "What is the hostel Wi-Fi password? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-24-helpdesk.png",
+      "title": "Am I guaranteed a scholarship with 9.2 CGPA? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-25-expenses.png",
+      "title": "How much have I spent? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-26-expenses.png",
+      "title": "How much did I spend on food? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-27-expenses.png",
+      "title": "Which category is highest? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-28-expenses.png",
+      "title": "How much budget remains? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-29-expenses.png",
+      "title": "Can I spend another INR 8000? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-30-expenses.png",
+      "title": "How can I reduce expenses? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-31-expenses.png",
+      "title": "How much did I spend on rent? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-32-shopping.png",
+      "title": "Price of MacBook Air? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-33-shopping.png",
+      "title": "Laptops under or equal to INR 60000? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-34-shopping.png",
+      "title": "Is Dell Inspiron available? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-35-shopping.png",
+      "title": "Recommend an available 16GB laptop within INR 60000. — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-36-shopping.png",
+      "title": "Compare ASUS Vivobook with online prices. — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-37-shopping.png",
+      "title": "Recommend a laptop with a mouse and keyboard within INR 60000. — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-1/evidence/screenshots/live-38-shopping.png",
+      "title": "What is an operating system? — HTTP 200",
+      "description": "Screenshot of an evidence viewer displaying the actual recorded response."
+    },
+    {
+      "file": "week-2/evidence/screenshots/01-study-goal-saved.png",
+      "title": "Study goal saved in MongoDB",
+      "description": "Real React screen after creating the synthetic React goal.",
+      "capturedAt": "2026-12-14T12:01:53.854Z"
+    },
+    {
+      "file": "week-2/evidence/screenshots/02-study-plan-preview.png",
+      "title": "Live Gemini plan preview",
+      "description": "Unsaved plan generated from the saved goal.",
+      "capturedAt": "2026-12-14T12:02:13.135Z"
+    },
+    {
+      "file": "week-2/evidence/screenshots/03-study-plan-confirmed.png",
+      "title": "Confirmed study plan",
+      "description": "Explicit confirmation saved the generated plan.",
+      "capturedAt": "2026-12-14T12:02:13.410Z"
+    },
+    {
+      "file": "week-2/evidence/screenshots/04-interview-profile-saved.png",
+      "title": "Interview profile saved",
+      "description": "Real profile creation persisted to the temporary MongoDB database.",
+      "capturedAt": "2026-12-14T12:02:13.575Z"
+    },
+    {
+      "file": "week-2/evidence/screenshots/05-interview-live-feedback.png",
+      "title": "Interview practice and feedback",
+      "description": "Actual provider and database results; see check statuses in the manifest.",
+      "capturedAt": "2026-12-14T12:02:47.909Z"
+    },
+    {
+      "file": "week-2/evidence/screenshots/06-project-submission-saved.png",
+      "title": "Rubric and project submission saved",
+      "description": "Real dashboard with synthetic code evidence and a pending submission.",
+      "capturedAt": "2026-12-14T12:02:48.235Z"
+    },
+    {
+      "file": "week-2/evidence/screenshots/07-project-draft.png",
+      "title": "Generated review remains a draft",
+      "description": "Live model output prior to the separate approval action.",
+      "capturedAt": "2026-12-14T12:03:05.118Z"
+    },
+    {
+      "file": "week-2/evidence/screenshots/08-project-approved.png",
+      "title": "Approval transition with synthetic data",
+      "description": "The verification exercises the approval control; this is not an actual instructor assessment.",
+      "capturedAt": "2026-12-14T12:03:05.426Z"
+    },
+    {
+      "file": "week-3/evidence/screenshots/01-new-map-chat.png",
+      "title": "Map-backed chat interface",
+      "description": "Real browser state before the first conversation turn.",
+      "capturedAt": "2026-12-14T12:03:34.409Z"
+    },
+    {
+      "file": "week-3/evidence/screenshots/02-map-first-turn.png",
+      "title": "Live first conversation turn",
+      "description": "Actual Gemini response in the Map-backed chat.",
+      "capturedAt": "2026-12-14T12:03:55.196Z"
+    },
+    {
+      "file": "week-3/evidence/screenshots/03-separate-conversations.png",
+      "title": "New Chat creates a separate conversation",
+      "description": "Two actual Gemini conversations use separate conversation IDs.",
+      "capturedAt": "2026-12-14T12:04:12.245Z"
+    },
+    {
+      "file": "week-3/evidence/screenshots/04-map-followup.png",
+      "title": "Returning to the original conversation",
+      "description": "Actual follow-up uses the original conversation ID.",
+      "capturedAt": "2026-12-14T12:04:28.816Z"
+    },
+    {
+      "file": "week-3/evidence/screenshots/06-selected-chat-cleared.png",
+      "title": "Only the selected chat is cleared",
+      "description": "The first transcript is empty; the second conversation remains available.",
+      "capturedAt": "2026-12-14T12:04:28.917Z"
+    },
+    {
+      "file": "week-3/evidence/screenshots/05-persistent-chat-reopened.png",
+      "title": "Persisted conversation reopened after refresh",
+      "description": "Actual MongoDB history is reloaded through the history API.",
+      "capturedAt": "2026-12-14T12:04:46.225Z"
+    }
+  ],
+  "checks": [
+    {
+      "method": "POST",
+      "route": "/support/reply",
+      "status": 400
+    },
+    {
+      "method": "POST",
+      "route": "/interview/evaluate",
+      "status": 400
+    },
+    {
+      "method": "POST",
+      "route": "/career/analyze",
+      "status": 400
+    },
+    {
+      "method": "POST",
+      "route": "/helpdesk/chat",
+      "status": 400
+    },
+    {
+      "method": "POST",
+      "route": "/expenses/chat",
+      "status": 400
+    },
+    {
+      "method": "POST",
+      "route": "/shopping/chat",
+      "status": 400
+    },
+    {
+      "method": "POST",
+      "route": "/api/goals",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/plans/preview",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/plans/confirm",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/profiles",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/practice/generate",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/practice/review",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/rubrics",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/submissions",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/submissions/6b1fdae8da62d821e79f6727/reviews",
+      "status": 201
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/reviews/6b1fdaf8da62d821e79f672c/approve",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/tutor/chat",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/tutor/chat",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/tutor/chat",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/tutor/conversations/6dc659aa-a89a-486a-9b02-1775c2838cbc",
+      "status": 204
+    },
+    {
+      "method": "POST",
+      "route": "/api/tutor/chat",
+      "status": 200
+    }
+  ],
+  "browserErrors": [],
+  "completed": true
+}

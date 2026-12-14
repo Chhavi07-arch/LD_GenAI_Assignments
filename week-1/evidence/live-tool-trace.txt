@@ -1,0 +1,80 @@
+{"event":"tool_start","name":"TavilySearch"}
+{"event":"tool_start","name":"TavilySearch"}
+{"event":"tool_start","name":"TavilySearch"}
+{"event":"tool_start","name":"TavilySearch"}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"examination"}}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"fees"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"library"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"attendance"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"fees"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"examination"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"assignments"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"scholarship"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"scholarship"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_total_expenses","input":{}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_category_expenses","input":{"category":"food"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_expense_breakdown","input":{}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"search_product","input":{"productName":"MacBook Air"}}
+{"event":"tool_start","name":"TavilySearch"}
+{"event":"tool_start","name":"TavilySearch"}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"library"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"fees"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_university_information","input":{"topic":"attendance"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_budget_status","input":{}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_budget_status","input":{"proposedAmount":8000}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_expense_breakdown","input":{}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"get_category_expenses","input":{"category":"rent"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"search_product","input":{"productName":"MacBook Air"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"check_stock","input":{"productName":"MacBook Air"}}
+{"event":"tool_start","name":"TavilySearch"}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"filter_products","input":{"category":"Laptops","maxPrice":60000}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"filter_products","input":{"category":"Laptop","maxPrice":60000}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"search_product","input":{"productName":"Dell Inspiron"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"filter_products","input":{"category":"Laptops","maxPrice":60000,"minRamGB":16}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"filter_products","input":{"category":"Laptop","maxPrice":60000,"minRamGB":16}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"check_stock","input":{"productName":"ASUS Vivobook"}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"search_product","input":{"productName":"ASUS Vivobook"}}
+{"event":"tool_start","name":"TavilySearch"}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"filter_products","input":{"category":"Laptops","maxPrice":60000}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"filter_products","input":{"category":"Laptop","maxPrice":60000}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"filter_products","input":{"category":"Accessories","maxPrice":15000}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"calculate_bundle","input":{"items":[{"productId":1,"quantity":1},{"productId":5,"quantity":1},{"productId":6,"quantity":1}],"budget":60000}}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"calculate_bundle","input":{"items":[{"productId":2,"quantity":1},{"productId":5,"quantity":1},{"productId":6,"quantity":1}],"budget":60000}}
+{"event":"tool_start","name":"TavilySearch"}
+{"event":"tool_start","name":"DynamicStructuredTool"}
+{"event":"tool_execution","name":"search_product","input":{"productName":"ASUS Vivobook"}}
+{"event":"tool_start","name":"TavilySearch"}

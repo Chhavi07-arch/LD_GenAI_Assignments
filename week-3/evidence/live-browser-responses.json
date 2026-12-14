@@ -1,0 +1,74 @@
+{
+  "mode": "Actual HTTP exchanges from real browser actions; no mocked providers",
+  "results": [
+    {
+      "week": "week-3",
+      "method": "POST",
+      "route": "/api/tutor/chat",
+      "request": {
+        "conversationId": "6dc659aa-a89a-486a-9b02-1775c2838cbc",
+        "prompt": "My preferred language is JavaScript. Explain closures with a small example."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "6dc659aa-a89a-486a-9b02-1775c2838cbc",
+        "response": "A closure in JavaScript is a function that remembers and has access to variables in its outer (enclosing) scope, even after that outer function has finished running. \n\nThink of it like a backpack the function carries around with it. No matter where the function goes later, it can still reach into that backpack to grab its variables.\n\nHere is a small, classic example in JavaScript:\n\n```javascript\nfunction makeCounter() {\n  let count = 0; // This variable is in the outer scope\n\n  return function() {\n    count++; // The inner function forms a closure and remembers 'count'\n    return count;\n  };\n}\n\nconst counter = makeCounter();\n\nconsole.log(counter()); // 1\nconsole.log(counter()); // 2\nconsole.log(counter()); // 3\n```\n\nEven though `makeCounter` has finished executing by the time we call `counter()`, the inner function still has access to `count` because of the closure.\n\nDoes this example make sense, or would you like to see how we might use closures for data privacy next?"
+      },
+      "checkedAt": "2026-12-14T12:03:55.051Z"
+    },
+    {
+      "week": "week-3",
+      "method": "POST",
+      "route": "/api/tutor/chat",
+      "request": {
+        "conversationId": "c86b5476-2c5e-4f70-88fc-961b0b2eef2f",
+        "prompt": "My preferred language is Python. Explain a simple function."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "c86b5476-2c5e-4f70-88fc-961b0b2eef2f",
+        "response": "A function in Python is like a mini-recipe or a reusable block of code. You give it some ingredients (called **arguments** or **parameters**), it does some work, and then it usually gives you back a result (using the `return` statement).\n\nHere is a simple example of a function that adds two numbers together:\n\n```python\n# 1. Define the function using 'def'\ndef add_numbers(num1, num2):\n    sum_result = num1 + num2\n    return sum_result\n\n\n# 2. Call the function and store the result\nresult = add_numbers(3, 5)\n\nprint(result)  # This will print: 8\n```\n\nIn this example:\n* `def` tells Python we are creating a function.\n* `add_numbers` is the name of our function.\n* `num1` and `num2` are the inputs.\n* `return` sends the final answer back out.\n\nWould you like to try writing a small function yourself, or would you like to see another example first?"
+      },
+      "checkedAt": "2026-12-14T12:04:12.134Z"
+    },
+    {
+      "week": "week-3",
+      "method": "POST",
+      "route": "/api/tutor/chat",
+      "request": {
+        "conversationId": "6dc659aa-a89a-486a-9b02-1775c2838cbc",
+        "prompt": "Which language did I tell you I prefer?"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "6dc659aa-a89a-486a-9b02-1775c2838cbc",
+        "response": "You told me your preferred language is JavaScript."
+      },
+      "checkedAt": "2026-12-14T12:04:28.702Z"
+    },
+    {
+      "week": "week-3",
+      "method": "DELETE",
+      "route": "/api/tutor/conversations/6dc659aa-a89a-486a-9b02-1775c2838cbc",
+      "request": null,
+      "status": 204,
+      "response": null,
+      "checkedAt": "2026-12-14T12:04:28.865Z"
+    },
+    {
+      "week": "week-3",
+      "method": "POST",
+      "route": "/api/tutor/chat",
+      "request": {
+        "conversationId": "337e2e55-8f98-4d86-bae6-ac7a4bec9c13",
+        "prompt": "My preferred language is JavaScript. Please remember it in this conversation."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "337e2e55-8f98-4d86-bae6-ac7a4bec9c13",
+        "response": "Got it! I have noted that your preferred language is JavaScript. \n\nWhat JavaScript concept would you like to explore today?"
+      },
+      "checkedAt": "2026-12-14T12:04:46.022Z"
+    }
+  ]
+}

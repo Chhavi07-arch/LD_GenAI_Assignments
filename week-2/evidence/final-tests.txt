@@ -1,0 +1,30 @@
+
+> ld-genai-assignments@1.0.0 test:week2
+> node --test week-2/tests/*.test.js
+
+✔ planner: 5 inclusive UTC days, 7.5 hours; preview/regenerate never save (1705.900666ms)
+✔ planner: today gives one day; past and >30 days reject before AI (35.821625ms)
+✔ planner: confirm saves student-edited text without another model call (34.28225ms)
+✔ planner: edited goal invalidates preview and confirmation rechecks dates (30.577917ms)
+✔ planner: invalid/unknown IDs, blank/too long plans and nonexistent calendar dates (25.656333ms)
+✔ planner: provider failure/empty output creates no plan (16.473791ms)
+✔ interview: create/list profiles, generate and persist questions from saved profile (31.179458ms)
+✔ interview: invalid profile, count and unknown profile never call AI (10.899416ms)
+✔ interview: successful review persists and remains after new app instance (16.447542ms)
+✔ interview: adversarial answer is passed as data with saved profile (19.047958ms)
+✔ interview: failures and empty output do not persist practice or review (17.3515ms)
+✔ interview: missing profile history is 404 and blank answer is 400 (7.053458ms)
+✔ reviewer: draft persists separately without approval or submission transition (15.86575ms)
+✔ reviewer: explicit approval saves edited final separately and marks submission (31.4545ms)
+✔ reviewer: two concurrent approvals result in one success and one conflict (38.493ms)
+✔ reviewer: missing references and malformed input return 404/400 (12.668834ms)
+✔ reviewer: failed generation persists nothing; new drafts never overwrite approval (28.797958ms)
+✔ database unavailable returns controlled 500, not false success (18.26025ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3563.73175

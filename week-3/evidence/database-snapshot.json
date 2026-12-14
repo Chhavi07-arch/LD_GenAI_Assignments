@@ -4,46 +4,46 @@
     {
       "_id": "chat-a",
       "__v": 0,
-      "createdAt": "2026-12-14T10:06:46.296Z",
+      "createdAt": "2026-12-14T11:52:38.779Z",
       "title": "I prefer JavaScript.",
-      "updatedAt": "2026-12-14T10:06:46.326Z"
+      "updatedAt": "2026-12-14T11:52:38.825Z"
     }
   ],
   "messages": [
     {
-      "_id": "6b1fbfb61d81093fbbbf3b5a",
+      "_id": "6b1fd886f07331ce0752a8e2",
       "conversationId": "chat-a",
       "role": "user",
       "content": "I prefer JavaScript.",
-      "createdAt": "2026-12-14T10:06:46.296Z",
-      "updatedAt": "2026-12-14T10:06:46.296Z",
+      "createdAt": "2026-12-14T11:52:38.779Z",
+      "updatedAt": "2026-12-14T11:52:38.779Z",
       "__v": 0
     },
     {
-      "_id": "6b1fbfb61d81093fbbbf3b5b",
+      "_id": "6b1fd886f07331ce0752a8e3",
       "conversationId": "chat-a",
       "role": "assistant",
       "content": "Scripted example answer",
-      "createdAt": "2026-12-14T10:06:46.296Z",
-      "updatedAt": "2026-12-14T10:06:46.296Z",
+      "createdAt": "2026-12-14T11:52:38.779Z",
+      "updatedAt": "2026-12-14T11:52:38.779Z",
       "__v": 0
     },
     {
-      "_id": "6b1fbfb61d81093fbbbf3b5e",
+      "_id": "6b1fd886f07331ce0752a8e6",
       "conversationId": "chat-a",
       "role": "user",
       "content": "Simplify the previous example.",
-      "createdAt": "2026-12-14T10:06:46.326Z",
-      "updatedAt": "2026-12-14T10:06:46.326Z",
+      "createdAt": "2026-12-14T11:52:38.825Z",
+      "updatedAt": "2026-12-14T11:52:38.825Z",
       "__v": 0
     },
     {
-      "_id": "6b1fbfb61d81093fbbbf3b5f",
+      "_id": "6b1fd886f07331ce0752a8e7",
       "conversationId": "chat-a",
       "role": "assistant",
       "content": "Scripted example answer",
-      "createdAt": "2026-12-14T10:06:46.326Z",
-      "updatedAt": "2026-12-14T10:06:46.326Z",
+      "createdAt": "2026-12-14T11:52:38.825Z",
+      "updatedAt": "2026-12-14T11:52:38.825Z",
       "__v": 0
     }
   ],

@@ -4,11 +4,11 @@ Weekly AI Engineering coursework by **Chhavi07-arch**.
 
 Assignment source: [Mrinal Bhattacharya's course repository](https://github.com/mrinal1224/L-D-AI-Engineering-2028-A/tree/main/assignments). Folder names and API contracts follow the professor's weekly roadmap. The fictional university, expense and product data come from the assignment statements.
 
-| Week | Work | Status |
-| --- | --- | --- |
-| [Week 1](week-1/README.md) | Six Express applications: native Gemini, LangChain, Tavily and custom tools | Implemented; automated checks recorded; live AI checks pending keys |
-| [Week 2](week-2/README.md) | Study planner, interview workspace, project review dashboard | Implemented; MongoDB/API/UI checks recorded; live AI checks pending keys |
-| [Week 3](week-3/README.md) | Stateless/Map tutor, multiple chats, persistent memory | Implemented; isolation, UI and process-restart checks recorded; live AI checks pending keys |
+| Week                       | Work                                                                        | Verification                                                         |
+| -------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| [Week 1](week-1/README.md) | Six Express applications: native Gemini, LangChain, Tavily and custom tools | 38 live acceptance cases; 45 screenshots                             |
+| [Week 2](week-2/README.md) | Study planner, interview workspace, project review dashboard                | Live generation, MongoDB saves and approval; 8 screenshots           |
+| [Week 3](week-3/README.md) | Stateless/Map tutor, multiple chats, persistent memory                      | Live isolation, clearing, refresh and process restart; 6 screenshots |
 
 ## Setup
 
@@ -29,6 +29,8 @@ The server binds to `127.0.0.1:3000`. This is a local classroom project using sy
 npm test
 ```
 
-See each week's README for endpoints, evidence and limitations. Automated tests do not establish the semantic accuracy of live model responses. Pending live checks and screenshots are listed explicitly rather than reported as completed.
+All **12 assignments across three weeks** are implemented. **103 automated checks passed**, both frontend production builds passed, and live Gemini/Tavily workflows were verified with synthetic data. The repository includes **59 real browser screenshots**, linked from each assignment.
 
-All 12 currently listed assignments have implementations. See [TESTING.md](TESTING.md) for the 103 passing automated checks, build results, sanitized evidence and pending live-model/screenshots checklist. Use `.nvmrc` (`nvm install`, then `nvm use`) for Node 24.
+Screenshot galleries: [Week 1](week-1/SCREENSHOTS.md), [Week 2](week-2/SCREENSHOTS.md), [Week 3](week-3/SCREENSHOTS.md). See [TESTING.md](TESTING.md) for actual provider responses, database evidence, sample-output reviews and reproduction commands. Automated provider doubles are labeled separately from live results.
+
+Use `.nvmrc` (`nvm install`, then `nvm use`) for Node 24. Live scripts use the ignored local `.env`; no API keys are committed. Model responses and external search results can vary and should be reviewed before relying on them.

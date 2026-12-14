@@ -1,0 +1,29 @@
+{
+  "mode": "Live Tavily request through the application LangChain tool; no Gemini invocation",
+  "checkedAt": "2026-12-14T11:29:42.575Z",
+  "tool": "tavily_search",
+  "query": "Tavily Search API documentation",
+  "resultCount": 5,
+  "sources": [
+    {
+      "title": "Tavily Search - ToolRegistry Hub",
+      "url": "https://toolregistry-hub.readthedocs.io/en/latest/tools/websearch/tavily"
+    },
+    {
+      "title": "What is the Tavily Search API? | Tavily Help Center",
+      "url": "https://help.tavily.com/articles/4840311948-tavily-search-api#key-features-3"
+    },
+    {
+      "title": "Tavily search integration - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/javascript/integrations/tools/tavily_search"
+    },
+    {
+      "title": "Tavily search integration - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/python/integrations/tools/tavily_search#instantiation"
+    },
+    {
+      "title": "Connect your AI agent to the web - Tavily Docs",
+      "url": "https://docs.tavily.com"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "Executed actual React event updates in jsdom; no model involved",
+  "outcomes": [
+    {
+      "updates": "two updates capturing the same count",
+      "initial": 0,
+      "result": 1
+    },
+    {
+      "updates": "two functional updaters",
+      "initial": 0,
+      "result": 2
+    }
+  ]
+}
